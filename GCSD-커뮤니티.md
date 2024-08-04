@@ -1,4 +1,4 @@
-GCSD는 2B2T AE 서버 CIC 운영사였던 2B2T AE CO.가 운영진 내부 클랜이었던 2B2T AE Clan과 2B2T AE 서버 CIC를 분사한 뒤 해산한 이후 2B2T AE Clan이 이름을 바꿔 존속하고 있는 커뮤니티다. 
+GCSD는 2B2T AE 서버 CIC 운영사였던 2B2T AE CO.가 전신 클랜이었던 2B2T AE Clan과 2B2T AE 서버 CIC를 분사한 뒤 해산한 이후 2B2T AE Clan이 이름을 바꿔 존속하고 있는 커뮤니티다. 
 
 # 2B2T AE
 
