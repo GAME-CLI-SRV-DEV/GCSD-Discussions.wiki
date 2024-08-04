@@ -61,5 +61,5 @@ Outfit8이 아스타틴을 플레이 한 것도 확인되었는데, 아스타틴
 
 현재 GCSD 커뮤니티의 리더는 플러그인 & 서버 소프트웨어 개발에 집중하고 있다.
 
-그중 Essentials를 사용하는 Netssentials가 가장 인기가 높다.
+그중 Minestom, Bukkit을 사용하는 MultiBukkit과 Essentials를 사용하는 Netssentials가 개발이 진행 예정이다.
  
