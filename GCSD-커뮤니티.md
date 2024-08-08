@@ -59,7 +59,9 @@ Outfit8이 아스타틴을 플레이 한 것도 확인되었는데, 아스타틴
 
 서버는 이제 그만둘 때 되었다 생각했는지 2024년 8월, 2B2T FT 서버를 분사, 동시에 운영사 내부 클랜인 2B2T AE Clan도 분사되어 GCSD 커뮤니티란 이름으로 개칭하고 2B2T AE에서 AE의 약자를 Animation Explorer로 바꾸며, 기존 2B2T AE 운영사 2B2T AE Co. 는 폐쇄 절차를 밟게 되었다. 이후 2B2T AE는 2Builders2Tools Animation Explorer 애니메이션 스튜디오로 존속하며 기존 2B2T FT 서버는 IGN/2B2T에 합병을 기다리고 있다.
 
-현재 GCSD 커뮤니티의 리더는 플러그인 & 서버 소프트웨어 개발에 집중하고 있다.
+현재 GCSD 커뮤니티의 리더는 플러그인 & 서버 소프트웨어 개발에 집중하고 있는 듯 했으나...
+
+하지만 커뮤니티 리더가 endzone.me가 다른 사람에게 인수된 것을 알아버렸는지 서버 CIC를 재합병했다. 이후 서버 CIC는 독일의 FalixNodes로 이전되며 주소는 approximasteranarchy2004.falix.me로,접속 포트는 20517로 변경된다. 즉 Approximaster가 한국 자체 호스팅에서 독일 위탁 호스팅로 이전했다.
 
 그중 Minestom, Bukkit을 사용하는 MultiBukkit과 Essentials를 사용하는 Netssentials가 개발이 진행 예정이다.
  
