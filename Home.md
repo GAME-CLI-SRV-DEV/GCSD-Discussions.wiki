@@ -106,12 +106,12 @@ finally, 2023-12: he can transfer to other Public Transportation, and he also be
 
 2024-6: BFOI Declares 2b2t FT, new variant.
 
-2024-8: 2B2T AE Clan Spun off from the 2B2T AE Company, and switched to a community under GCSD as a Discussion Panel. 2B2T AE Clan Changed name to GCSD community and 2B2T AE is now a animation studios under GCSD Community, Resulting the AE now stands for Animation Explorers and the existing 2B2T AE Company went through liquidation procedures. 2B2T AE Server Company In Company Spun Off and ended the server era begun in Feburary 25 as the 2B2T AE Server CIC will be sold to 2B2T.BE or 2B2T.org
+2024-8: 2B2T AE Clan Spun off from the 2B2T AE Company, and switched to a community under GCSD as a Discussion Panel. 2B2T AE Clan Changed name to GCSD community and 2B2T AE is now a animation studios under GCSD Community, Resulting the AE now stands for Animation Explorers and the existing 2B2T AE Company went through liquidation procedures. 2B2T AE Server Company In Company Spun Off and ended the server era begun in Feburary 25 as the 2B2T AE Server CIC will be sold to 2B2T.BE or 2B2T.org. However,
 
-here we are at the present day.
+Now:
+Approximaster Moved the Server to Germany, Permanent Change.
+3.5 GB, 250 People. 2B2T AE Clan has Declared a Revived Era Of The Former CIC.
+2B2T AE Clan has rebought 100% Stock of 2B2T AE SERVER CIC. And that become Approximaster.
 
-![image](https://github.com/user-attachments/assets/e7555b9e-cb76-48de-bc05-348253bf7eec)
 
-2BUILDERS2TOOLS Andromeda Edition Servers Company In Company spun off from the 2B2T AE Company and waiting for it to sold to IGN Or 2B2T. 2B2T AE Company is already Liquidated and Closed Permanently.
 
-we can still saw the Clan, only renamed to GCSD Company. GCSD Community is now a surviving corporation of the 2B2T AE Clan and the Victory Animations VGCP.
