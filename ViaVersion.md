@@ -20,4 +20,4 @@ The Only Public Instance is
 | Auth-Type | Domain | Port | Owner | Status |
 |--|--|--|--|--|
 | OpenAuthMod | viaproxy.raphimc.net, Proxied To address_port_version.viaproxy.lenni0451.net:38888(/viaproxy address port version) | 25565 | ViaVersion | Down |
-| OpenAuthMod | address_port_version.viaproxy.2002-904c-0812-ffff-64-ff9b-144.76.8.18.sslip.io | 53587 | GCSD, Owner of This Document and Owner of approximasteranarchy2004.falixsrv.me:20517 | Online |
+| OpenAuthMod | address_port_version.viaproxy.anarchyconnect.duckdns.org | 53587 | GCSD, Owner of This Document and Owner of approximasteranarchy2004.falixsrv.me:20517 | Online |
