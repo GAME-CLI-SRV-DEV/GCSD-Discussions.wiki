@@ -14,7 +14,7 @@ The Only Public Instance is
 |--|--|--|--|--|
 | web-OpenAuthMod | via.re.yt.nom.br <-> viaaas.duckdns.org | 25565 | ViaVersion | Online |
 | web-OpenAuthMod | via.geyserconnect.net | 25565 | Greaper88 | Online |
-| OpenAuthMod | viaversionasaservice.2002-904c-0812-ffff-64-ff9b-144.76.8.18.sslip.io | 25377 | GCSD, Owner of This Document and Owner of approximasteranarchy2004.falixsrv.me:20517 | Online |
+| OpenAuthMod | viaversionasaservice.2002-904c-0812-ffff-64-ff9b-144.76.8.18.sslip.io | 25377 | GCSD, Owner of This Document and Owner of approximasteranarchy2004.falixsrv.me:20517 | Stopped Operating. |
 
 ### List Of ViaProxy Instance
 | Auth-Type | Domain | Port | Owner | Status |
