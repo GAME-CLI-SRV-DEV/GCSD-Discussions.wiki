@@ -41,7 +41,56 @@ foldy: You Are Under Arrest for supporting criminals!
 after all criminals arrested...
 
 Villagers654 is put in a interrogation room.
+
 blocky: admit it, or you will get tortured by Blockys funny doins international.
+
 Villagers654: i admit it, but i dont wish to confess.
 
+blocky: you do not wish to confess ey? we will now expose your secrets! that's it, time to go to courtroom.
 
+now, the courtroom occurs.
+
+### Virtual Courtroom Scenario Script
+
+#### **Scene 1: Introduction**
+- **Judge Barney:** (Appears on screen) "Good morning, everyone! Welcome to the citizen court of the Approximaster Republic. I am Judge Barney Theodore Dinosaur. Today, we are here to address the case of Villagers654, A President of endzone.me, zPika, OrangeLazyFox, Rook8056, WhiteDucker007, and nikinok. Let's get started!"
+- **Clerk:** (Appears on screen) "All parties, please state your names for the record."
+
+#### **Scene 2: Opening Statements**
+- **Prosecutor:** (Appears on screen) "Your Honor, my name is [Prosecutor's Name], representing the state. Today, we will prove that the defendants are guilty of brainwashing, banning, abusing, and griefing."
+- **Defense Attorney:** (Appears on screen) "Your Honor, my name is [Defense Attorney's Name], representing the defendants. We will show that the accusations against them are unfounded."
+
+#### **Scene 3: Presentation of Evidence**
+- **Prosecutor:** (Shares screen to present evidence) "Your Honor, I would like to present Exhibit A, which is a series of chat logs showing the brainwashing activities of nikinok."
+- **Judge Barney:** "Exhibit A is admitted into evidence."
+
+#### **Scene 4: Witness Testimony**
+- **Prosecutor:** "I call CensingSmile123 to the stand."
+- **CensingSmile123:** (Appears on screen) "I swear to tell the truth, the whole truth, and nothing but the truth."
+- **Prosecutor:** "Can you please state your name and what happened to you?"
+- **CensingSmile123:** "My name is CensingSmile123. I was banned and abused by Villagers654 and nikinok, and my base was griefed by the other defendants."
+
+#### **Scene 5: Cross-Examination**
+- **Defense Attorney:** "Your Honor, I would like to cross-examine the witness."
+- **Judge Barney:** "You may proceed."
+- **Defense Attorney:** "CensingSmile123, isn't it true that you had conflicts with the defendants prior to these incidents?"
+- **CensingSmile123:** "Yes. In Fact, they tormented my members, prior to these incidents."
+
+#### **Scene 6: Closing Arguments**
+- **Prosecutor:** "Your Honor, the evidence clearly shows that the defendants are guilty of the charges."
+- **Defense Attorney:** "Your Honor, the evidence presented does prove beyond a reasonable doubt that my clients are guilty."
+
+#### **Scene 7: Jury Deliberation**
+- **Judge Barney:** "The jury will now deliberate. We will reconvene in 2 minutes."
+- **(After deliberation)**
+- **Ice Cube:** "We, the jury, find the defendants guilty."
+
+#### **Scene 8: Verdict**
+- **Judge Barney:** "The court finds the defendants guilty."
+- **Judge Barney:** "nikinok, zpika, OrangeLazyFox, Rook8056, WhiteDucker007, you guys are sentenced to 1 million years in prison."
+- **Judge Barney:** "Villagers654, you have been sentenced to DEATH, WHICH IS YOU ARE GETTING BURIED ALIVE WITHOUT OXYGEN. ANY LAST WORDS BEFORE YOU LEAVE THIS WORLD?"
+- **Villagers654:** "This Barney Error Is Bogus, And it's againist the Geneva Convention to execute me by buring me alive."
+- **Judge Barney:** "i dont care, you will get a punishment day. after the punishment day, you are going to get handcuffed, put in a straightjacket, tied up with ropes and chains with a blindfold on and your mouth is duct taped. and then you are put in a coffin, which is also chained up in a biometric heat sensitive chamber, where oxygen levels are dropped so low, that it keeps you alive but your muscles are not oxygenated enough to move. then that chamber is put into the safe with inside is plasma lasers, pressure plates and landmines, 
+so that safe is buried at this grave."
+![image](https://github.com/user-attachments/assets/d17c6298-edee-4545-92f1-438b1518faa2)
+- **Villagers654:** "NOOOOOOOOOOOOOOOOOOOOOOO"
