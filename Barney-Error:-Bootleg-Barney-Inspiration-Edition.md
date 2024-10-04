@@ -54,20 +54,20 @@ now, the courtroom occurs.
 
 #### **Scene 1: Introduction**
 - **Judge Barney:** (Appears on screen) "Good morning, everyone! Welcome to the citizen court of the Approximaster Republic. I am Judge Barney Theodore Dinosaur. Today, we are here to address the case of Villagers654, A President of endzone.me, zPika, OrangeLazyFox, Rook8056, WhiteDucker007, and nikinok. Let's get started!"
-- **Clerk:** (Appears on screen) "All parties, please state your names for the record."
+- **Clerk Basketball :** (Appears on screen) "All parties, please state your names for the record."
 
 #### **Scene 2: Opening Statements**
-- **Prosecutor:** (Appears on screen) "Your Honor, my name is [Prosecutor's Name], representing the state. Today, we will prove that the defendants are guilty of brainwashing, banning, abusing, and griefing."
-- **Defense Attorney:** (Appears on screen) "Your Honor, my name is [Defense Attorney's Name], representing the defendants. We will show that the accusations against them are unfounded."
+- **Prosecutor Foldy:** (Appears on screen) "Your Honor, my name is Foldy, representing the state. Today, we will prove that the defendants are guilty of brainwashing, banning, abusing, and griefing."
+- **Defense Attorney PaulRubsFeet:** (Appears on screen) "Your Honor, my name is PaulRubsFeet, representing the defendants. We will show that the accusations against them are unfounded."
 
 #### **Scene 3: Presentation of Evidence**
-- **Prosecutor:** (Shares screen to present evidence) "Your Honor, I would like to present Exhibit A, which is a series of chat logs showing the brainwashing activities of nikinok."
+- **Prosecutor Foldy:** (Shares screen to present evidence) "Your Honor, I would like to present Exhibit A, which is a series of chat logs showing the brainwashing activities of nikinok."
 - **Judge Barney:** "Exhibit A is admitted into evidence."
 
 #### **Scene 4: Witness Testimony**
-- **Prosecutor:** "I call CensingSmile123 to the stand."
+- **Prosecutor Foldy:** "I call CensingSmile123 to the stand."
 - **CensingSmile123:** (Appears on screen) "I swear to tell the truth, the whole truth, and nothing but the truth."
-- **Prosecutor:** "Can you please state your name and what happened to you?"
+- **Prosecutor Foldy:** "Can you please state your name and what happened to you?"
 - **CensingSmile123:** "My name is CensingSmile123. I was banned and abused by Villagers654 and nikinok, and my base was griefed by the other defendants."
 
 #### **Scene 5: Cross-Examination**
@@ -82,8 +82,7 @@ now, the courtroom occurs.
 
 #### **Scene 7: Jury Deliberation**
 - **Judge Barney:** "The jury will now deliberate. We will reconvene in 2 minutes."
-- **(After deliberation)**
-- **Ice Cube:** "We, the jury, find the defendants guilty."
+- **Ice Cube:** "I Saw Villagers654 Wrecked Rocky, We, the jury, find the defendants guilty."
 
 #### **Scene 8: Verdict**
 - **Judge Barney:** "The court finds the defendants guilty."
