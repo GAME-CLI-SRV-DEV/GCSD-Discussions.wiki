@@ -28,3 +28,7 @@ The Only Public Instance is
 |--|--|--|--|--|--|
 | OpenAuthMod | viaproxy.raphimc.net, Proxied To address_port_version.viaproxy.lenni0451.net:38888(/viaproxy address port version) | 25565 | ViaVersion | Down | NONE |
 | web-OpenAuthMod | address_port_version.viaproxy.anarchyconnect.duckdns.org | 53587 | GCSD, Owner of This Document and Owner of approximasteranarchy2004.falixsrv.me:20517 | Online | vpshared_login_webserver.viaproxy.anarchyconnect.duckdns.org:53587
+
+### Incidents and Controversy
+### 2024 ViaProxy Version compatiblity Incident
+The Authenticator Server started to malfunction in anarchyconnect as the instance start to not function. Authenticator Server owner Reported it to ayunami2000 immediately, and they are waiting
