@@ -70,7 +70,7 @@ Outfit8이 아스타틴을 플레이 한 것도 확인되었는데, 아스타틴
 
 2023년 1월 1일, 아프록시마스터 시대의 시작이 알려지면서 반AuroraNetwork 이념을 확실히 하였으나, 1개월 후,
 
-2월 23일, "suginoko11"의 장난으로 "suginoko11"이 해킹을 당한 것으로 오인해 서버가 서비스 종료하였다. 이로서 아스타틴 국제서버로 불린 2B2T AE Crossplay는 1년만에 역사 속으로 사라졌을 뿐만 아니라 운영자는 CensingSmile123은 다른 게임에서 최후를 맞게 되었다. 이후 9월 중순 2B2T DX라는 이름으로 컴백하였으나
+2월 23일, "suginoko11"의 장난으로 "suginoko11"이 해킹을 당한 것으로 오인해 서버가 서비스 종료하였다. 이로서 아스타틴 국제서버로 불린 2B2T AE Crossplay는 1년만에 역사 속으로 사라졌을 뿐만 아니라 운영자 CensingSmile123은 다른 게임에서 최후를 맞게 되었다. 이후 9월 중순 2B2T DX라는 이름으로 컴백하였으나
 이는 일시적이었고, 2024년 BFOI Post-2B2T AE가 나오며 GCSD(GAME Client&Server Development, GAME-CLI-SRV-DEV) Github Organization까지 생긴 뒤 2B2T AE가 Plazma로 구동되는 다른 서버 바리에이션 2B2T FT를 만들었으나
 
 서버는 이제 그만둘 때 되었다 생각했는지 2024년 8월, 2B2T FT 서버를 분사, 동시에 운영사 내부 클랜인 2B2T AE Clan도 분사되어 GCSD 커뮤니티란 이름으로 개칭하고 2B2T AE에서 AE의 약자를 Animation Explorer로 바꾸며, 기존 2B2T AE 운영사 2B2T AE Co. 는 폐쇄 절차를 밟게 되었다. 이후 2B2T AE는 2Builders2Tools Animation Explorer 애니메이션 스튜디오로 존속하며 기존 2B2T FT 서버는 IGN/2B2T에 합병을 기다리고 있다. 8월 기준, 2B2T FT 서버는 GCSD에 재인수되었다.
