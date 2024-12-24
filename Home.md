@@ -1,6 +1,7 @@
 Welcome to the GCSD-Discussions wiki!
 
-This is a Global Wiki, as the GCSD-Discussions are community Originated from 2B2T AE, server terrorist group of 2b2t crossplay, hosted by [Infinite Games Network](https://github.com/ign-gg) 
+This is a Global Wiki, as the GCSD-Discussions are community Originated from 2B2T AE, 
+2B2T AE was a server terrorist group of 2b2t crossplay, hosted by [Infinite Games Network](https://github.com/ign-gg) 
 
 # GCSD History:
 
@@ -90,9 +91,9 @@ Post-"Last Christmas of the 2B2T AE"
 
 2023-4, The End of the BFOI Post-Crossplay: The BFOI Got Cancelled, as "CensingSmile123" is now called Outfit7GameStorageTSBFOI2009//OmegaApproximasterEmpire2009.
 
-2023-5: he tries to use transfer ability and fails. he tryed to make a barney error.
+2023-5: he tries to use transfer ability and fails. he also tried to make a "barney error".
 
-2023-6: He now makes a barney error and plays magmamc.
+2023-6: He now makes a "barney error" and plays magmamc.
 
 2023-9: he gets an idea from the trip to seoul children's grand park.
 
