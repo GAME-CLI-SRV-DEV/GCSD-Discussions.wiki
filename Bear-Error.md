@@ -63,7 +63,26 @@ now, i am going to register your address,
 /register trophyviaproxy
 DONE
 
-Now it's done.
-returning to previous location
-General Grievous: GIVE ME THAT
-Howie: WHAT THE HELL YOU CAN'T DO THAT
+Now it's done.\
+returning to previous location...\
+General Grievous: GIVE ME THAT\
+Howie: WHAT THE HELL YOU CAN'T DO THAT\
+
+---------------------------- Lets go back, Approximaster is shutted down. -------------------------------
+
+Survival Minecraft Server anarchy.ac
+Anarchy is a Minecraft server offering players a Vanilla Survival experience featuring PvP, a massive world and minimal rules. It provides a raw and unfiltered gameplay environment where players can freely build, explore and PvP.
+Join and play with your friends.
+
+Howie: No! Boring Minecraft Server anarchy.ac. Anarchy is a Boring Server That was supposed to offer Slimefun and Changable Gamemode Experience and it's supposed to Feature Bunch of plugins, Such as Towny, Factions, MysticMorbius, and Worldwide Shrinkth.
+
+Balloony(IN LOL): Uh, Actually... it's worldedit. not worldwide shrinkth. also, it's MysticMobs, Not MysticMorbius.
+
+Howie: IT SHOULD PROVIDE PLUGIN MODIFIED GAMEPLAY ENVIRONMENT WHERE PLAYERS USE CUSTOM ITEMS FROM SLIMEFUN, EATS UNHEALTHY FOODS INSTEAD OF FOODS FROM VANILLA MINECRAFT, AND RPG All Day! DO NOT JOIN AND PLAY WITH YOUR FRIENDS, GO PLAY APPROXIMASTER INSTEAD.
+
+Kini(kiniwini.com): Actually Howie, Approximaster is Shutted Down Because they are making hosting Services.
+
+Howie: Oh OK.
+
+
+
