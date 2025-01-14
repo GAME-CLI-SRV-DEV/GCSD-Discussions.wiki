@@ -3,7 +3,7 @@ GCSD는 2B2T AE 서버 CIC 운영사였던 2B2T AE CO.가 전신 클랜이었던
 |----|----|----|----|----|----|
 | 2B2T AE Clan | CensingSmile123 | 2021년 8월 xNyanKawaii와 CensingSmile123을 주축으로 설립 | - | 본부 | 아프록시마스터 서버 |
 | 레이지 아나키스트 연합 | CensingSmile123 | 2024년 10월 CensingSmile123을 주축으로 연합 설립 및 활동 시작 | 2024년 11월 서버종료로 강제해산 | 레이지 서버 진영 | 아프록시마스터 서버 |
-| Team Neko | nekodayo8442 | 설립시기 불명, nekodayo8442를 주축으로 설립 | - | 제1일본진영(Team Unko가 흡수되는 형식으로 2022년 12월 합류) | mc.2b2tpvp.jp |
+| Team Neko | nekodayo8442 | 설립시기 불명, nekodayo8442를 주축으로 설립 | - | 제1일본진영(Team Unko가 흡수되는 형식으로 2022년 12월 22일, 2022년 12월 24일 합류) | mc.2b2tpvp.jp |
 | Team NTRa | mino3753 | 설립시기 불명, mino3753를 주축으로 설립 | - | 제2일본진영(2022년 11월 합류) | - |
 | Team Unko | suginoko1 | 설립시기 불명, suginoko1를 주축으로 설립 | 2022년 12월 제1일본진영이 Team Neko에 흡수됨으로 해산 | 구 제1일본진영(2022년 10월 합류) | ??? -> mc.2b2tpvp.jp |
 | 제3일본진영 | Oxygen9646 | nakafu882, AlecSteve4___1__, Oxygen9646, seisanpc911 등을 중심으로 결성 | - |제3일본진영 | - |
@@ -53,11 +53,11 @@ Roblox AE는 Roblox 안의 Roblox 프로젝트로 불린다.
 
 할로윈 Roblox 다운 사태 이후 프로젝트가 진행되는 듯 하는 한편 2B2T AE 쪽에서 2차 침공 계획도 수립했으나
 
-Roblox AE는 Robux를 받는데 시간이 걸렸고, 결국 프로젝트는 해체된다.
+Roblox AE는 그룹 설립을 위한 Robux를 받는데 시간이 걸렸고, 결국 프로젝트는 해체된다.
 
 프로젝트의 실패로 인해 여파가 Victory Korea로 흘러가, Victory Korea는 2022년 저장 공간 부족으로 인해 토킹톰 엔드게임 제작을 끝마치는 데 실패한다. 토킹톰 엔드게임의 실패로 Victory Korea Animation Studios(구 Anymations)는 2022년 해산했다. 
 
-이후 2022년 클랜 리더가 입양하세요라는 게임에서 스노우 캣 대신 물소를 받는 악몽을 꾼 뒤, 2B2T AE는 이로 인해 다시 일어나기에 이른다.
+이후 2022년 클랜 리더가 "입양하세요!"라는 게임에서 스노우 캣 대신 물소를 받는 악몽을 꾼 뒤, 2B2T AE는 이로 인해 다시 일어나기에 이른다.
 
 이후 2월 25일 서버가 오픈되고 3월 중 서바이벌 서버로 전환, 4월 중 크로스플레이를 선언하면서 5월 전성기를 누렸다.
 
@@ -89,7 +89,8 @@ Outfit8이 아스타틴을 플레이 한 것도 확인되었는데, 아스타틴
 현재 GCSD 커뮤니티의 리더는 서버 소프트웨어를 개발하고 있다.
 그중 Minestom, Bukkit을 사용하는 MultiBukkit과 Essentials를 사용하는 Netssentials가 개발이 진행 예정이다.
 
-8월 말기, 커뮤니티 리더가 endzone.me가 다른 사람에게 인수된 것을 알아버렸는지 서버 CIC를 재합병했다. 이후 서버 CIC는 독일의 FalixNodes로 이전되며 주소는 approximasteranarchy2004.falixsrv.me로,접속 포트는 20517로 변경된다. 즉 Approximaster가 한국 자체 호스팅에서 독일 위탁 호스팅으로 이전했다. 이 항목은 아프록시마스터 스튜디오 항목 참고.
+8월 말기, 커뮤니티 리더가 endzone.me가 다른 사람에게 인수된 것을 알아버렸는지 서버 CIC를 재합병했다. 이후 서버 CIC는 독일의 FalixNodes로 이전되며 주소는 approximasteranarchy2004.falixsrv.me로,접속 포트는 20517로 변경된다.\ 
+실질적으로는 Approximaster가 한국 자체 호스팅에서 독일 위탁 호스팅으로 이전했는데 이 항목은 아프록시마스터 스튜디오 항목 참고.
 
 9월, 색깔 채팅 유료화를 명분으로 레이지의 운영자 metapho를 상대로 한 서버 침공 계획이 수립되었고, 이후 VIAaaS 서버를 통해 레이지 1.19.4 이하 클라이언트 유저들을 이용한 서버 침공이 계획 수립되었다. 계획 진행을 위해 레이지 무정부주의 연합이 창설되었으나 11월 레이지 서버와 아프록시마스터 서버가 종료되면서 해당 단체는 해산되었다.
 
