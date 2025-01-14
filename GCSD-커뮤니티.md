@@ -1,4 +1,15 @@
 GCSD는 2B2T AE 서버 CIC 운영사였던 2B2T AE CO.가 전신 클랜이었던 2B2T AE Clan과 2B2T AE 서버 CIC를 분사한 뒤 해산한 이후 2B2T AE Clan이 이름을 바꿔 존속하고 있는 커뮤니티다. 
+| 단체 | 리더 | 설립 | 해산 | 진영 | 공식 서버 |
+|----|----|----|----|----|----|
+| 2B2T AE Clan | CensingSmile123 | 2021년 8월 xNyanKawaii와 CensingSmile123을 주축으로 설립 | - | 본부 | 아프록시마스터 서버 |
+| 레이지 아나키스트 연합 | CensingSmile123 | 2024년 10월 CensingSmile123을 주축으로 연합 설립 및 활동 시작 | 2024년 11월 서버종료로 강제해산 | 레이지 서버 진영 | 아프록시마스터 서버 |
+| Team Neko | nekodayo8442 | 설립시기 불명, nekodayo8442를 주축으로 설립 | - | 제1일본진영(Team Unko가 흡수되는 형식으로 2022년 12월 합류) | mc.2b2tpvp.jp |
+| Team NTRa | mino3753 | 설립시기 불명, mino3753를 주축으로 설립 | - | 제2일본진영(2022년 11월 합류) | - |
+| Team Unko | suginoko1 | 설립시기 불명, suginoko1를 주축으로 설립 | 2022년 12월 제1일본진영이 Team Neko에 흡수됨으로 해산 | 구 제1일본진영(2022년 10월 합류) | ??? -> mc.2b2tpvp.jp |
+| 제3일본진영 | Oxygen9646 | nakafu882, AlecSteve4___1__, Oxygen9646, seisanpc911 등을 중심으로 결성 | - |제3일본진영 | - |
+| 2B2T AE Endzone JE Clan | LarnerA, Samyboy2341 | LarnerA, Samyboy2341을 주축으로 endzone 반-Villa파가 합류 | - | 제1Endzone진영 | - |
+| Imperial Empire Crossplay Branch | EmperorThas | 실질적 합류 | - | 제1AuroraAnarchy진영 | new anarchy |
+
 |서버이름|서버IP|성립|서버종료 및 개편, 종료사유|
 |---|---|---|---|
 2B2T AE - 게임마을 서버 | 221.138.99.159:19132 | 2022년 2월 25일 IGN 커뮤니티의 xNyanKawaii에게 반대하는 세력이 커지자 그에 대항하여 설립 | 개편: 2022년 3월 10일, 2B2T AE 서바이벌 서버
