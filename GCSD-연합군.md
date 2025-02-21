@@ -1,11 +1,11 @@
-GCSD 연합군은 산하 서버들을 이끌고 타 서버와 자주 전쟁을 일으켰던 연합군이다.\
-현재는 플러그인 개발 부문, 서버 운영 부문, 애니메이션 부문이 아프록시마스터 스튜디오로 이관되어 사실상 검은 면으로서 숨어있다가, 과거의 청산을 위해 3월 해산될 예정이다.
+GCSD 연합군은 산하 서버들을 이끌고 타 서버와 자주 전쟁을 일으켰던 연합군이자, 무정부 서버의 플러그인화를 위한 정당이었다.\
+역대 2B2T BE 그룹 중 유일하게 정당 활동을 한 그룹이었다. 현재는 플러그인 개발 부문, 서버 운영 부문, 애니메이션 부문이 아프록시마스터 스튜디오로 이관되어 사실상 검은 면으로서 숨어있다가, 과거의 청산을 위해 3월 해산될 예정이다.
 
 
 | 단체 | 리더 | 설립 | 해산 | 진영 | 공식 서버 |
 |----|----|----|----|----|----|
-| 2B2T AE Clan | CensingSmile123 | 2021년 8월 xNyanKawaii와 CensingSmile123을 주축으로 설립 | - | 본진 | 아프록시마스터 서버, 4k4k.fun, 7b7t.fun, 5b5tPE.xyz  |
-| abazinia 연합 | wasabiBOBBY9288/fardaccount69 | 2021년 8월 xNyanKawaii와 CensingSmile123을 주축으로 설립 | - | 본진 | 4k4k.fun, 2b3t,  |
+| 2B2T AE Clan | CensingSmile123 | 2021년 8월 xNyanKawaii와 CensingSmile123을 주축으로 설립 | 2025년 3월 1일 해산 확정 | 본진 | 아프록시마스터 서버, 4k4k.fun, 7b7t.fun, 5b5tPE.xyz  |
+| abazinia 연합 | wasabiBOBBY9288/fardaccount69 | 2B2T AE 개별 합류 | - | 본진 | 4k4k.fun, 2b3t,  |
 | 레이지 아나키스트 연합 | CensingSmile123 | 2024년 10월 CensingSmile123을 주축으로 연합 설립 및 활동 시작 | 2024년 11월 서버종료로 강제해산 | 레이지 서버 진영 | 아프록시마스터 서버 |
 | Team Neko | nekodayo8442 | 설립시기 불명, nekodayo8442를 주축으로 설립 | - | 제1일본진영(Team Unko가 흡수되는 형식으로 2022년 12월 22일, 2022년 12월 24일 합류) | mc.2b2tpvp.jp |
 | Team NTRa | mino3753 | 설립시기 불명, mino3753를 주축으로 설립 | - | 제2일본진영(2022년 11월 합류) | - |
@@ -14,6 +14,13 @@ GCSD 연합군은 산하 서버들을 이끌고 타 서버와 자주 전쟁을 �
 | 2B2T AE Endzone Clan | LarnerA, Samyboy2341 | LarnerA, Samyboy2341을 주축으로 endzone 반-Villa파가 합류 | - | 제1Endzone진영 | - |
 | Imperial Empire Crossplay Branch | EmperorThas | 실질적 합류 | - | 제1AuroraAnarchy진영 | new anarchy |
 | 페이퍼 하드포크 반대 연합 | CensingSmile123 | 2025년 1월 설립 | 2025년 2월 해산 | 아프록시마스터 스튜디오 2004 플러그인 부문 | 아프록시마스터 서버 |
+
+# 전신(2021)
+![image](https://github.com/user-attachments/assets/7a9c82c8-78fa-4ef4-963a-077a2cc98972)
+[sb09]Sunny Bunnies 2009(2021년 8월 2B2T AE로 신설 합당) 
+
+![image](https://github.com/user-attachments/assets/ae9d0f85-09bd-487f-9b29-fa18a5df2aed)
+Exodus, 베이스 파괴 이후 8월 친Nyan계가 개별 합류 및 2B2T AE로 신설 합당
 
 # 창설: 
 
@@ -50,7 +57,9 @@ Outfit8이 아스타틴을 플레이 한 것도 확인되었는데, 아스타틴
 하지만 많이 가입/합병/흡수시킨 것이 내부 분열을 일으켰고, 클랜의 해체를 주도하고 말았다. 
 
 ## 분열의 시작/분열
-11월, suginoko1의 가입에 반발한 MobsInfinity 구파 상급계들이(VickyLoll/Redmoo/RedmooLoll, Sarvesh_Prince, Lunar_52) 2B2T AE 연합(무지개연합)에서 제명됨과 동시에 무지개당(플러그인아나키즘당, 무정부 서버의 플러그인 서버화를 지향한다)에서 출당되었다. MobsInfinity는 즉시 WhiteBear3581에게 넘어갔고 구파 상급계는 OT에 합류하였다.
+11월, suginoko1의 가입에 반발한 MobsInfinity 구파 상급계들이(VickyLoll/Redmoo/RedmooLoll, Sarvesh_Prince, Lunar_52) 2B2T AE 연합(무지개연합)에서 제명됨과 동시에 무지개당(플러그인아나키즘당의 약칭, 무정부 서버의 플러그인 서버화를 지향한다)에서 출당되었다. MobsInfinity는 즉시 WhiteBear3581에게 넘어갔고 구파 상급계는 OT에 합류하였다.
+![image](https://github.com/user-attachments/assets/826befcc-e50a-4090-a3d8-b010a25d18ab)
+
 
 2월 23일, endzone.me 친Villa파벌에게 공격을 당하는 바람에 결국 내부 분열이 일어나 실질적 임시 해체되었다. 따라서 클랜은 2023년 중반에서는 껍데기만 남았고 Outfit7게임저장소 세계관 또한 버려진 줄 알았으나...
 
@@ -59,15 +68,14 @@ Outfit8이 아스타틴을 플레이 한 것도 확인되었는데, 아스타틴
 # 아프록시마스터 스튜디오로의 서버 운영권 이관
 2024년 4월 연합군이 아프록시마스터의 전신 GCSD를 창설하였다.
 
-2024년 7월 2B2T AE 서버 운영을 중단하고 GCSD가 2B2T애니메이션익스플로러, 2B2T게임앤클라이언트를 가져가 합병하는 형식으로, 2B2T에이이앤비이와 분리되었다. 2B2T에이이앤비이는 이후 문을 닫았다.
+2024년 7월 2B2T AE 서버 운영을 중단하고 GCSD가 2B2T애니메이션익스플로러, 2B2T게임앤클라이언트를 가져가 합병하는 형식으로 2B2T에이이앤비이와 분리되었다. 2B2T에이이앤비이는 이후 문을 닫았다.
 
 이후 8월 2B2T에이이앤비이를 GCSD가 재오픈하였다. 
 
 9월, 색깔 채팅 유료화를 명분으로 레이지의 운영자 metapho를 상대로 한 서버 침공 계획이 수립되었고, 이후 VIAaaS, ViaProxy 서버를 통해 레이지 1.19.4 이하 클라이언트 유저들을 이용한 서버 침공이 계획 수립되었다. 계획 진행을 위해 레이지 무정부주의 연합이 창설되었으나 10월 레이지 서버가 종료되면서 해당 단체는 해산되었다. 
 
-11월 다량의 랙 때문에 서버를 종료하였다.  연합군은 게임 서버, 게임 클라이언트 개발, 애니메이션 제작을 아프록시마스터 스튜디오에 넘겼다.
+11월 다량의 랙 때문에 서버를 종료하였다. 연합군은 게임 서버, 게임 클라이언트 개발, 애니메이션 제작을 아프록시마스터 스튜디오에 넘겼다.
 
 # 마지막 임무 및 청산
-> 아프록시마스터 스튜디오 2004는 EULA를 준수하고자, 과거를 청산합니다.
 
 1월, PPAG의 플러그인과 서버 버전 정보를 입수하였다. 하지만 연합군은 EULA 준수의, EULA 준수에 의한, EULA 준수를 위한, 아프록시마스터 스튜디오 2004의 과거 청산을 위해, 3월 1일 해산이 예정되었다.
