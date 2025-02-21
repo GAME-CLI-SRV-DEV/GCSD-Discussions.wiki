@@ -10,8 +10,8 @@
 
 > 2020년, SpigotMC 포럼의 공격적인 운영으로 인해 우리는 플러그인 저장소를 BuiltByBit로 이전했습니다. 이전 이후, SpigotMC는 Kangarko 계정을 정지하였고 이전 정보를 검열하였으며, 이로 인해 우리는 이전 사실을 알릴 수 없습니다. 
 > - 마테즈 파칸
-![제목 없음](https://github.com/user-attachments/assets/dc92b515-6787-4a1b-8702-0954609a5a29)
 
 2020년 Spigot 포럼 계정 정지 사건으로 
 
 # md-5의 불량한 태도
+![제목 없음](https://github.com/user-attachments/assets/dc92b515-6787-4a1b-8702-0954609a5a29)
