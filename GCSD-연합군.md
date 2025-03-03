@@ -4,7 +4,8 @@ GCSD 연합군은 산하 서버들을 이끌고 타 서버와 자주 전쟁을 �
 
 | 단체 | 리더 | 설립 | 해산 | 진영 | 공식 서버 |
 |----|----|----|----|----|----|
-| 무지개신당 | CensingSmile123 | 2021년 8월 xNyanKawaii와 CensingSmile123을 주축으로 설립 | 2025년 3월 1일 해산하였으나 9시 경 재등록. | 본진 | 아프록시마스터 서버, 4k4k.fun, 7b7t.fun, 5b5tPE.xyz  |
+| 아프록시마스터 제1군사회의 | CensingSmile123 | 2021년 8월 xNyanKawaii와 CensingSmile123을 주축으로 설립, 3월 해산했으나 3월 2일 분리. | - | 본진 | 아프록시마스터 서버, 4k4k.fun, 7b7t.fun, 5b5tPE.xyz  |
+| 무지개신당 | CensingSmile123 | 2021년 8월 xNyanKawaii와 CensingSmile123을 주축으로 설립 | 2025년 아프록시마스터 운영자간의 정치단체로 전환. | 본진 | 아프록시마스터 서버, 4k4k.fun, 7b7t.fun, 5b5tPE.xyz  |
 | abazinia 연합 | wasabiBOBBY9288/fardaccount69 | 2B2T AE 개별 합류 | - | 본진 | 4k4k.fun, 2b3t,  |
 | 레이지 아나키스트 연합 | CensingSmile123 | 2024년 10월 CensingSmile123을 주축으로 연합 설립 및 활동 시작 | 2024년 11월 서버종료로 강제해산 | 레이지 서버 진영 | 아프록시마스터 서버 |
 | Team Neko | nekodayo8442 | 설립시기 불명, nekodayo8442를 주축으로 설립 | - | 제1일본진영(Team Unko가 흡수되는 형식으로 2022년 12월 22일, 2022년 12월 24일 합류) | mc.2b2tpvp.jp |
