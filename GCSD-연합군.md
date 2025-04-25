@@ -1,28 +1,12 @@
 GCSD 연합군은 산하 서버들을 이끌고 타 서버와 자주 전쟁을 일으켰던 연합군이자, 무정부 서버의 플러그인화를 위한 정당이었다.\
-역대 2B2T BE 그룹 중 유일하게 정당 활동을 한 그룹이었다. 현재는 플러그인 개발 부문, 서버 운영 부문, 애니메이션 부문이 아프록시마스터 스튜디오로 이관되어 사실상 검은 면으로서 숨어있다가, 과거의 청산을 위해 3월 해산되었으나 PPAG를 독재하는 폭력단체 척살단을 청산하고자 재등록되었다.
-
-
-| 단체 | 리더 | 설립 | 해산 | 진영 | 공식 서버 |
-|----|----|----|----|----|----|
-| 아프록시마스터 제1군사회의 | CensingSmile123 | 2021년 8월 xNyanKawaii와 CensingSmile123을 주축으로 설립, 3월 해산했으나 3월 2일 분리. | - | 본진 | 아프록시마스터 서버, 4k4k.fun, 7b7t.fun, 5b5tPE.xyz  |
-| 무지개신당 | CensingSmile123 | 2021년 8월 xNyanKawaii와 CensingSmile123을 주축으로 설립 | 2025년 아프록시마스터 운영자간의 정치단체로 전환. | 본진 | 아프록시마스터 서버, 4k4k.fun, 7b7t.fun, 5b5tPE.xyz  |
-| abazinia 연합 | wasabiBOBBY9288/fardaccount69 | 2B2T AE 개별 합류 | - | 본진 | 4k4k.fun, 2b3t,  |
-| 레이지 아나키스트 연합 | CensingSmile123 | 2024년 10월 CensingSmile123을 주축으로 연합 설립 및 활동 시작 | 2024년 11월 서버종료로 강제해산 | 레이지 서버 진영 | 아프록시마스터 서버 |
-| Team Neko | nekodayo8442 | 설립시기 불명, nekodayo8442를 주축으로 설립 | - | 제1일본진영(Team Unko가 흡수되는 형식으로 2022년 12월 22일, 2022년 12월 24일 합류) | mc.2b2tpvp.jp |
-| Team NTRa | mino3753 | 설립시기 불명, mino3753를 주축으로 설립 | - | 제2일본진영(2022년 11월 합류) | - |
-| Team Unko | suginoko1 | 설립시기 불명, suginoko1를 주축으로 설립 | 2022년 12월 제1일본진영이 Team Neko에 흡수됨으로 해산 | 구 제1일본진영(2022년 10월 합류) | ??? -> mc.2b2tpvp.jp |
-| 제3일본진영 | Oxygen9646 | nakafu882, AlecSteve4___1__, Oxygen9646, seisanpc911 등을 중심으로 결성 | - |제3일본진영 | - |
-| 2B2T AE Endzone Clan | LarnerA, Samyboy2341 | LarnerA, Samyboy2341을 주축으로 endzone 반-Villa파가 합류 | - | 제1Endzone진영 | - |
-| Imperial Empire Crossplay Branch | EmperorThas | 실질적 합류 | - | 제1AuroraAnarchy진영 | new anarchy |
-| 페이퍼 하드포크 반대 연합 | CensingSmile123 | 2025년 1월 설립 | 2025년 2월 해산 | 아프록시마스터 스튜디오 2004 플러그인 부문 | 아프록시마스터 서버 |
-
+역대 2B2T BE 그룹 중 유일하게 서버 홍보 활동을 한 그룹이었다. 현재는 플러그인 개발 부문, 서버 운영 부문, 애니메이션 부문이 아프록시마스터 스튜디오로 이관되어 사실상 검은 면으로서 숨어있다가, 과거의 청산을 위해 3월 해산되었다. 이후 Dongho455에 대항할 목적으로 재등록되었으나 PPAG가 한번 더 종료되면서 해산하였다.
 
 # 전신(2021)
 ![image](https://github.com/user-attachments/assets/7a9c82c8-78fa-4ef4-963a-077a2cc98972)
-[sb09]Sunny Bunnies 2009(2021년 8월 2B2T AE로 신설 합당) 
+[sb09]Sunny Bunnies 2009(2021년 8월 2B2T AE로 신설 창단) 
 
 ![image](https://github.com/user-attachments/assets/ae9d0f85-09bd-487f-9b29-fa18a5df2aed)
-Exodus, 베이스 파괴 이후 8월 친Nyan계가 개별 합류 및 2B2T AE로 신설 합당
+Exodus, 베이스 파괴 이후 8월 친Nyan계가 개별 합류 및 2B2T AE로 신설 창단
 
 # 창설: 
 
@@ -78,4 +62,4 @@ Outfit8이 아스타틴을 플레이 한 것도 확인되었는데, 아스타틴
 
 11월 다량의 랙 때문에 서버를 종료하였다. 연합군은 게임 서버, 게임 클라이언트 개발, 애니메이션 제작을 아프록시마스터 스튜디오에 넘겼다.
 
-1월, PPAG의 플러그인과 서버 버전 정보를 입수하였다. 하지만 연합군은 EULA 준수의, EULA 준수에 의한, EULA 준수를 위한, 아프록시마스터 스튜디오 2004의 과거 청산을 위해, 3월 1일 해산하였으나 PPAG의 단체인 척살단을 해산시키기 위하여 PPAG에서 무지개신당으로 재등록하였다.
+1월, PPAG의 플러그인과 서버 버전 정보를 입수하였다. 하지만 연합군은 EULA 준수의, EULA 준수에 의한, EULA 준수를 위한, 아프록시마스터 스튜디오 2004의 과거 청산을 위해, 3월 1일 해산하였으나 Dongho455의 기지 그리핑을 목적으로 PPAG에서 재등록하였다.
