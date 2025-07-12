@@ -66,7 +66,7 @@ DONE
 Now it's done.\
 returning to previous location...\
 General Grievous: GIVE ME THAT\
-Howie: WHAT THE HELL YOU CAN'T DO THAT\
+Howie: WHAT THE HELL YOU CAN'T DO THAT
 
 ---------------------------- Lets go back, Approximaster is shutted down. -------------------------------
 
@@ -84,5 +84,9 @@ Kini(kiniwini.com): Actually Howie, Approximaster is Shutted Down Because they a
 
 Howie: Oh OK.
 
-
-
+Next template:\
+Announcer: Anarchy.ac is Funny. Play Now!\
+Howie: Bombardiro Crocodilo Bombardiro Crocodilo Bombardiro Crocodilo Bombardiro Crocodilo Bombardiro Crocodilo Bombardiro Crocodilo Bombardiro Crocodilo Bombardiro Crocodilo Bombardiro Crocodilo Bombardiro Crocodilo Bombardiro Crocodilo Bombardiro Crocodilo Bombardiro Crocodilo Bombardiro Crocodilo Bombardiro Crocodilo Bombardiro Crocodilo Bombardiro Crocodilo Bombardiro Crocodilo Bombardiro Crocodilo Bombardiro Crocodilo
+nikinok: Oh Come on. Not this Bombardiro Crocodilo Meme. This meme is dead.
+Howie: I DONT CARE YOU BIG OHIO LOSER
+nikinok: WTH DID YOU JUST SAY
