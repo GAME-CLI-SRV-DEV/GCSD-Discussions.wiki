@@ -87,6 +87,7 @@ Howie: Oh OK.
 Next template:\
 Announcer: Anarchy.ac is Funny. Play Now!\
 Howie: Bombardiro Crocodilo(x29)\
-nikinok: Oh Come on. Not this Bombardiro Crocodilo Meme. This meme is dead.
-Howie: I DONT CARE YOU BIG OHIO LOSER
+nikinok: Oh Come on. Not this Bombardiro Crocodilo Meme. This meme is dead.\
+Howie: I DONT CARE YOU OHIOAN\
 nikinok: WTH DID YOU JUST SAY
+*KABOOM*
