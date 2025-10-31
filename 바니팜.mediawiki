@@ -4,6 +4,6 @@
 |colspan="4"| <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/12558863-5859-461c-ae07-fb89388e36a6" />
 |-
 |rowspan="1"| 버전
-|베드락 에디션 1.21 <ref><cite class="unaccessable">현재 최신 버전 1.21.120에서 패킷 처리 오류로 접속이 안된다.</cite></ref>
+|베드락 에디션 1.21(현재 최신 버전 1.21.120에서 패킷 처리 오류로 접속이 안된다.)
 |}
 
