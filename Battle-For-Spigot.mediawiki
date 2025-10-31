@@ -1,0 +1,11 @@
+{| class="wikitable"
+!colspan="6"| Battle For Omega Island: Battle For Spigot
+|-
+|colspan="2"| <img width="351" height="249" alt="image" src="https://github.com/user-attachments/assets/1e49d0fd-9b5f-4c3e-af72-46cc9ba7db61" />
+|-
+|주최
+|오렌지 주스맛 픽셀화 스피커박스
+|-
+|참가자
+|BFB에서 64명, TPOT에서 24명, Outfit8TSB 세계관에서 
+|}
