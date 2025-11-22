@@ -4,8 +4,26 @@
 |colspan="2"| <img width="351" height="249" alt="image" src="https://github.com/user-attachments/assets/1e49d0fd-9b5f-4c3e-af72-46cc9ba7db61" />
 |-
 |주최
-|오렌지 주스맛 픽셀화 스피커박스
+|픽셀화 스피커박스
 |-
 |참가자
-|BFB에서 64명, TPOT에서 24명, Outfit8TSB 세계관에서 
+|BFB에서 64명, TPOT에서 24명, Outfit8TSB 세계관에서 62명
 |}
+
+	
+== 세계관 ==
+=== BFS: Tonight, We Steal, the Spigot! ===
+==== 사건의 발단 ====
+{| class="wikitable"
+!colspan="6"| Spread
+|-
+|colspan="2"| 
+|-
+|API
+|Bukkit API, Spigot API, Paper API
+|-
+|마지막 지원 버전
+|1.21.10-pre1-experimental-SNAPSHOT
+|}
+
+당시 스프레드 버킷(Spigot팀에서 1.10 버전 타코스피곳을 포크해 한번더 최적화했다고 자랑하는데 말만 그렇지, 실상은 아무 최적화도 안되있을 뿐더러 무려 Trojan.win32.spread라는 멀웨어가 포함되어 있었다. 해당 멀웨어의 패키지명은 org.spigotmc.hack, 그리고 메인클래스명은 main이다.) 에 포함된 트로이목마 때문에 OneShot 게임에 의도하지 않은 코드가 자동 삽입되었는데, 문제는, 그 코드가 6월 30일 프리웨어 버전 출시당시 게임을 끄면 갑자기 주인공이었던 니코가 목숨을 잃는 코드였다!
