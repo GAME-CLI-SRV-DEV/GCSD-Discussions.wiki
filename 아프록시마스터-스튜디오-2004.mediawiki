@@ -1,0 +1,16 @@
+
+{| class="wikitable" style="text-align: center; color: green;"
+!colspan="6" | Approximaster Studios 2004
+|-
+|colspan="4"| <img width="624" height="53" alt="image" src="https://github.com/user-attachments/assets/aa43571a-93c7-498e-9f50-4cebf65e9ae8" /> 
+|-
+|rowspan="2"| 결성
+|-
+| 2024년 11월 4차 서버 운영 중단 이후
+|-
+|rowspan="2"| 기능 정지 및 해산
+|-
+| 2026년 마인크래프트 버전 번호 개편으로 인한 반발로 사실상 해산
+|}
+
+GAME-CLI-SRV-DEV가 새로 탄생한 서버 운영/게임 개발 스튜디오. 2026년 마인크래프트 버전 번호 개편으로 해산되었다.
