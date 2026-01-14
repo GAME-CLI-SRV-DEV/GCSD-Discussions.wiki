@@ -1,0 +1,26 @@
+가상의 TV 채널이다.
+{| class="wikitable"
+!colspan="6"| GoAnimate TV Corp.
+|-
+|colspan="2"| 
+<img width="601" height="600" alt="image" src="https://github.com/user-attachments/assets/dfe038c5-3988-4825-b9a6-e8de66cf597e" />
+|-
+|사이트주소
+|nbc.goanimate.com
+|-
+|모회사
+|GoStudio Holdings Corp.
+|}
+
+{| class="wikitable"
+!colspan="6"| GoStudio Holdings Corp.
+|-
+|colspan="2"| 
+<img width="601" height="600" alt="image" src="https://github.com/user-attachments/assets/dfe038c5-3988-4825-b9a6-e8de66cf597e" />
+|-
+|사이트주소
+|nbc.goanimate.com
+|-
+|모회사
+| NBC-CBS-Paramount-Comcast 
+|}
