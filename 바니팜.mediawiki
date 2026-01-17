@@ -3,7 +3,7 @@
 |-
 | 크러쉬서버(2021) (인수)
 |rowspan="2" |  크러쉬서버(2022)
-|rowspan="2" | 소멸(사업자의 상호변경)
+|rowspan="2" | 서비스 종료
 |-
 | 크러쉬서버(2022)
 |-
@@ -11,9 +11,9 @@
 |-
 | 크러쉬서버(2022)
 |rowspan="2" |  바니팜 (2023)
-|rowspan="2" | 존속
+|rowspan="2" | 현재
 |-
-| 바니팜서버(2023)
+| 바니팜서버(OBT, 2023)
 |}
 
 {| class="wikitable" style="text-align: center; color: green;"
