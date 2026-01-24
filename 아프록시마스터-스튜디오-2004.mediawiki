@@ -39,7 +39,7 @@ GAME-CLI-SRV-DEV로 알려진 서버 운영/게임 개발 스튜디오.
 !colspan="6" | 마인크래프트 서버/길드 연합
 |-
 | (창설)
-|rowspan="3" |APX국제플러그인모드서버길드민주동맹연합
+|rowspan="3" |국제플러그인모드서버길드민주동맹연합 (창설준비위원회)
 |rowspan="3" | (현재)
 |-
 | 아프록시마스터 스튜디오 2004 
@@ -49,9 +49,10 @@ GAME-CLI-SRV-DEV로 알려진 서버 운영/게임 개발 스튜디오.
 
 
 {| class="wikitable" style="text-align: center; color: green;"
-!colspan="6" | APX국제플러그인모드서버길드민주동맹연합 설립준비위원회
+!colspan="6" | 국제플러그인모드서버길드민주동맹연합 창설준비위원회
 |-
-|colspan="4"|<img width="896" height="548" alt="image" src="https://github.com/user-attachments/assets/99b75751-c452-491b-8665-58d1ddaba98b" />
+|colspan="4"|
+<img width="896" height="548" alt="image" src="https://github.com/user-attachments/assets/627f6110-070e-4798-aa1b-79d27c366828" />
 |-
 |rowspan="2"| 결성
 |-
@@ -74,6 +75,10 @@ GAME-CLI-SRV-DEV로 알려진 서버 운영/게임 개발 스튜디오.
 | 다양함.
 |}
 
+<img width="896" height="548" alt="image" src="https://github.com/user-attachments/assets/99b75751-c452-491b-8665-58d1ddaba98b" />
+
+(APX국제서버연합 창설부터 국제서버길드민주동맹연합 창설위원회로 격하 직전 로고)
+ 
 서버와 길드를 넘나드는 비바닐라 연합이다.
 
 == 참여 ==
@@ -84,12 +89,42 @@ GAME-CLI-SRV-DEV로 알려진 서버 운영/게임 개발 스튜디오.
 매직랜드(냥팜)
 
 === 아프록시마스터 스튜디오 2004 ===
+{| class="wikitable" style="text-align: center; color: green;"
+!colspan="6" | Approximaster Studios 2004
+|-
+|colspan="4"| <img width="624" height="53" alt="image" src="https://github.com/user-attachments/assets/60f4441c-0d86-4a44-8eb9-8243f360a0ae" />
+|-
+|rowspan="2"| 가입
+|-
+| 2026년 1월 25일
+|-
+|-
+|rowspan="2"| 이념/성향
+|-
+| 성장진보주의(진보)
+|}
 
 
 == 배제 ==
 
-=== 아스타틴 계열 서버(구름골) <ref>서버의 대표인 잭플이 "척살단" 재건에 힘을 쓰겠다 하여 배제하였다.</ref> ===
+=== 아스타틴 계열 서버(구름골) ===
 
+=== 구름골 ===
+{| class="wikitable" style="text-align: center; color: green;"
+!colspan="6" | 구름골
+|-
+|colspan="4"| 
+<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/860492f0-5654-4af0-92c8-ebde13a8f248" />
+|-
+|rowspan="2"| 배제사유
+|-
+| 극단적 이념 단체 소속
+|-
+|-
+|rowspan="2"| 이념/성향
+|-
+| 불명
+|}
 ==== 서버 ====
 
 달소읍
