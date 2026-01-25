@@ -133,7 +133,22 @@ GAME-CLI-SRV-DEV로 알려진 서버 운영/게임 개발 스튜디오.
 === PPAG Network ===
 
 ==== 길드 ==== 
-척살단<ref>당시 서버장이었던 Outfit8TSB에게 TP를 강요하고 좌표까지 찍었다. 결국 이로 인해 outfit8TSB는 8월 무정부 서버계에서 한 차례 은퇴하였고, 이후 연말 26.1 업데이트로 무정부 서버계에서 완전 은퇴했다. 이후 척살단은 2026년 창설된 동맹에서 배제되었다.</ref>
+척살단
+
+{| class="wikitable" style="text-align: center; color: green;"
+!colspan="6" | 척살단<ref>당시 서버장이었던 Outfit8TSB에게 TP를 강요하고 좌표까지 찍었다. 결국 이로 인해 outfit8TSB는 8월 무정부 서버계에서 한 차례 은퇴하였고, 이후 연말 26.1 업데이트로 무정부 서버계에서 완전 은퇴했다. 이후 척살단은 2026년 창설된 동맹에서 배제되었다.</ref>
+|-
+|colspan="4"| 
+<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/860492f0-5654-4af0-92c8-ebde13a8f248" />
+|-
+|rowspan="2"| 배제사유
+|-
+| 극단적 파시즘 성향
+|-
+|rowspan="2"| 이념/성향
+|-
+| 국가사회주의
+|}
 
 = 각주 =
 <references>
