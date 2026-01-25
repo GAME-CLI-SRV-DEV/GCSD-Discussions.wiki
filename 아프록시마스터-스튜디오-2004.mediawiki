@@ -101,17 +101,17 @@ GAME-CLI-SRV-DEV로 알려진 서버 운영/게임 개발 스튜디오.
 |-
 |rowspan="2"| 이념/성향
 |-
-| 성장진보주의(진보)
+| 성장진보주의(진보), 중도보수주의(보수)
 |}
 
 
 == 배제 ==
 
-=== 아스타틴 계열 서버(구름골) ===
+=== 아스타틴/제4제국 계열 서버(구름골) ===
 
 === 구름골 ===
 {| class="wikitable" style="text-align: center; color: green;"
-!colspan="6" | 구름골
+!colspan="6" | 제4제국
 |-
 |colspan="4"| 
 <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/860492f0-5654-4af0-92c8-ebde13a8f248" />
@@ -144,12 +144,14 @@ GAME-CLI-SRV-DEV로 알려진 서버 운영/게임 개발 스튜디오.
 |-
 |rowspan="2"| 배제사유
 |-
-| 극단적 파시즘 성향
+| 극단적 파시즘 성향 및 위장 단체(PPAG 공산당) 운영
 |-
 |rowspan="2"| 이념/성향
 |-
-| 국가사회주의
+| 국가사회주의(극우)
 |}
+====== 산하 단체 ======
+PPAG 공산당<ref>공산당이라고는 하지만 실상은 그냥 파시즘 단체다.</ref>
 
 = 각주 =
 <references>
