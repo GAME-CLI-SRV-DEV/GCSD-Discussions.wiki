@@ -9,5 +9,4 @@ NIP 서버(NIP.IO로 대체 가능)와 CGNAT 아이피 식별 서버가 필요�
 
 = 애니캐스트 포트포워드(보안) =
 도메인은 UUID.ipv4/6.protocol.natprovider 형식. ISP가 애니캐스트를 제공한다. UUID.ipv4/6.protocol.natprovider는 DDNS기 때문에, 해당도메인에 다른 도메인을 씌우면
-도메인을 정상 사용할 수 있다. 유저가 UUID.ipv4/6.protocol.natprovider로 연결하면, 연결된 IP를 찾아 전송한다. 아이피가 CGNAT 환경이면 NIP로 접속한다.
-예를 들어, cf0c5483-35b4-4bb3-bae5-23f8914890fe UUID가 부여된 상태에서, TCP+UDP 포트포워딩을 할경우 protocol 접두사는 생략, TCP, UDP를 따로 한경우 tcp, udp 가 붙는다. cf0c5483-35b4-4bb3-bae5-23f8914890fe.ipv4.tcp.viewnat.viewmultimediainternet.com:25565는 TCP 규칙 25565 포트포워드에 대칭된다.
+도메인을 정상 사용할 수 있다. 유저가 UUID.ipv4/6.protocol.natprovider로 연결하면, 연결된 IP를 찾아 전송한다. 아이피가 CGNAT 환경이면 NIP로 접속한다. 각 프로토콜당 2개의 UUID가 생성된다.
