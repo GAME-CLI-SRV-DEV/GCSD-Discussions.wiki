@@ -126,5 +126,26 @@ GAME-CLI-SRV-DEV로 알려진 서버 운영/게임 개발 스튜디오.
 |-
 | 국제플러그인모드서버길드민주동맹연합
 |}
+
+= 출시 예정인 서비스, 기기 =
+
+== 게임기 ==
+<img width="1043" height="170" alt="image" src="https://github.com/user-attachments/assets/a8406f46-9722-4c01-8ead-9e992b71f541" />
+<img width="1043" height="170" alt="image" src="https://github.com/user-attachments/assets/aff3526e-5dd6-4a55-81b4-82f0125b7e8f" />
+
+
+리눅스 기반 거치형 게임기다. 케이블과 VHS 비디오 테이프가 추가되있는 블루레이 미디어 게임기로, 플로피 디스크 드라이브, 베이직 전용 데이타셋이 있고,
+지원하는 포맷은 CD 레인보우 북 전체, DVD, HD-DVD, BD를 지원한다. BD 또한 모든 포맷을 지원한다.
+연결 방법도 각양 각색인데, RF 스위치, 동축 케이블, RCA 컴포지트, RCA 컴포넌트, 3.5 컴포넌트, 3.5 컴포지트, S-영상, HDMI, PC로 연결하면 된다.
+
+또한, 외부 입력을 지원한다. 
+
+기획당시 부팅화면이다.
+즉, 원래는 아프록시마스터 스튜디오 2004가 "GPL/MIT Copyleft Entertainment Interactives" 브랜드를 앞세워 제작할 예정이었다.
+<img width="951" height="526" alt="image" src="https://github.com/user-attachments/assets/a1118073-f113-4674-afe9-fe9db3eaf5b4" />
+하지만 잠시 후, GPL/MIT Copyleft Entertainment Interactives가 FOSS Copyleft Interactive Entertainment Company로 바뀌었다.
+
+출시 부팅화면에서 `Copyright (C) Approximaster Studios 2004 Free Open-source Ultimate Copyleft Interactive Entertainment, All Rights Reversed.`로 표기된다. 카피레프트 라이선스와 오픈 소스 라이선스를 섞어 사용해서 All Rights Reversed가 된 것.
+
 = 각주 =
 <references>
