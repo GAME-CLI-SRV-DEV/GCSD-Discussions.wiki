@@ -6,10 +6,6 @@
 |-
 | 2022년 4월 16일
 |-
-|rowspan="2"| 전신
-|-
-| ANY/O7GS
-|-
 |rowspan="2"| 설립자
 |-
 | Outfit8TSB
