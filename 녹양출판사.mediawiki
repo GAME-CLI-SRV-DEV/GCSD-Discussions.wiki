@@ -8,7 +8,7 @@
 |-
 |rowspan="2"| 전신
 |-
-| ANY
+| ANY/O7GS
 |-
 |rowspan="2"| 설립자
 |-
