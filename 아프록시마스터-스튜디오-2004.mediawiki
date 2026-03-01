@@ -74,7 +74,6 @@ Outfit8TSB는 무정부의 플러그인화를 주장하였으나 주류 플레�
 |-
 |}
 
-
 {| class="wikitable" style="text-align: center; color: green;"
 !colspan="6" | 국제플러그인모드서버길드민주동맹연합
 |-
