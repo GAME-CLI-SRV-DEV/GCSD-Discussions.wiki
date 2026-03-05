@@ -168,14 +168,20 @@ Outfit8TSB는 무정부의 플러그인화를 주장하였으나 주류 플레�
 
 == 게임기 ==
 <img width="1043" height="170" alt="image" src="https://github.com/user-attachments/assets/a8406f46-9722-4c01-8ead-9e992b71f541" />
-<img width="1043" height="170" alt="image" src="https://github.com/user-attachments/assets/aff3526e-5dd6-4a55-81b4-82f0125b7e8f" />
+<img width="1043" height="170" alt="image" src="https://github.com/user-attachments/assets/b4e093aa-b0d5-4d9e-b40e-7f982495acbb" />
+<img width="1043" height="170" alt="image" src="https://github.com/user-attachments/assets/b2f6b932-9997-4f3f-a956-751c9b4279b4" />
+<img width="1043" height="170" alt="image" src="https://github.com/user-attachments/assets/31c5c927-f796-40f7-bc2b-5a5fd89c00e2" />
+
+<img width="1043" height="170" alt="image" src="https://github.com/user-attachments/assets/ca2ea380-9bd7-46b6-b367-c8c6e2a173e5" />
+
 
 
 리눅스 기반 거치형 게임기다. 케이블과 VHS 비디오 테이프가 추가되있는 블루레이 미디어 게임기로, 플로피 디스크 드라이브, 베이직 전용 데이타셋이 있고,
 지원하는 포맷은 CD 레인보우 북 전체, DVD, HD-DVD, BD를 지원한다. BD 또한 모든 포맷을 지원한다.
 연결 방법도 각양 각색인데, RF 스위치, 동축 케이블, RCA 컴포지트, RCA 컴포넌트, 3.5 컴포넌트, 3.5 컴포지트, S-영상, HDMI, PC로 연결하면 된다.
 
-또한, 외부 입력을 지원한다. 
+또한, 외부 입력을 지원한다. 케이블 셋탑박스 DVR이기도해서 지역방송(안테나TV), 유선방송(케이블TV), 위성방송, IPTV를 시청가능하며, 인터넷 스트리밍 앱 또한 지원해서 젤리핀과 사용 가능하다. 여담으로, 이 셋톱박스 디스플레이가 17자리 7SEG LED다.
+표기 양식은 PCCC.HH:MM:SS:CC.TTTTT. PCCC는 채널번호(EX: P021). T는 유선-위성-IPTV방송일경우 CABLE, 지역방송일경우 LOCAL이다. HH:MM:SS:CC는 현재시간을 타임코드 형식으로 스톱워치 시간으로 표기한 시스템이며, 녹화모드일경우 PCCC부분은 REC, 현재시간 부분은 녹화시간 T부분이 저장매체(TAPE, DISC, HDD)로 바뀐다. VHS모드일경우 PCCC부분은 VHS, 현재시간 부분이 재생시간, T부분은 CH[채널번호2자리], 그리고 디스크 모드일 경우 PCCC부분은 DISC, 현재시간 부분이 재생시간이되며, T부분은 트랙넘버가 표시된다. 녹화시간과 재생시간은 둘 다 타임코드 형식인 HH:MM:SS:FF로 표시되며, 프레임레이트는 20, 25, 30, 60, 100까지 설정 가능하다.
 
 = 각주 =
 <references>
