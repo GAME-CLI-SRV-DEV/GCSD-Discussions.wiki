@@ -8,5 +8,6 @@
 == 세계관 변경 ==
 뭉탱이 드립 추가<br />
 minus8, zedrin, CS124-THICC 카테고리 소속 캐릭터 추가<br />
-제이와 친구들 추가<br />
+제이와 친구들 외 타 IP 추가<br />
 Primary Series 변경: BFOI -> BFS
+메인 에디터 변경: Kinemaster -> FlashThemes + Kinemaster
