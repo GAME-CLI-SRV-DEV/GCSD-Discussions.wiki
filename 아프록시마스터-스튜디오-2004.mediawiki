@@ -175,6 +175,8 @@ Outfit8TSB는 무정부의 플러그인화를 주장하였으나 주류 플레�
 <img width="1043" height="170" alt="image" src="https://github.com/user-attachments/assets/b4e093aa-b0d5-4d9e-b40e-7f982495acbb" />
 <img width="1043" height="170" alt="image" src="https://github.com/user-attachments/assets/b2f6b932-9997-4f3f-a956-751c9b4279b4" />
 <img width="1043" height="170" alt="image" src="https://github.com/user-attachments/assets/af1b75e8-8a25-4582-a64c-56a8917b4ea3" />
+<img width="945" height="187" alt="image" src="https://github.com/user-attachments/assets/b083ac40-6087-4a47-b669-d48f9a0ef136" />
+<img width="945" height="187" alt="image" src="https://github.com/user-attachments/assets/7ce728fd-88d1-43e7-b3bd-3c11ba797ae1" />
 
 
 리눅스 기반 거치형 기술중립성 유선방송-안테나 방송 수신 DVR 겸용 게임기다. 케이블과 VHS 비디오 테이프가 추가되어있는 블루레이 미디어 게임기로, 플로피 디스크 드라이브, 베이직 전용 데이타셋이 있고,
