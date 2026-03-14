@@ -1,9 +1,9 @@
-| 단체 | 단체 | 단체 |
+|  |  |  |
 |------|------|-----|
-| Exodus | Exodus | Exodus |
-| Sunny Bunnies 2009 | 2B2T AE(개별 합류) | 2B2T AE 서버연합 |
+| (창설) | Exodus | Exodus |
+| (창설) | 2B2T AE(개별 합류) | TEAM RAINBOW |
 
-| 단체 | 단체 |
+|  |  |
 |------|-----|
 | 명 | Exodus |
 | 창설자/리더 | SADD_FIVER |
