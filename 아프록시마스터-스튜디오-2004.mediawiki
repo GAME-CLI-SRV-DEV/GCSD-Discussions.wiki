@@ -48,7 +48,7 @@ JWonLEE와 Outfit8TSB는 원래 사이가 좋았으나, 이념 차이로 인해 
 Outfit8TSB는 무정부의 플러그인화를 주장하였으나 주류 플레이어인 JWonLEE는 그럴 거면 플러그인 서버를 가라며 의견을 묵살했다. 급기야 JWonLEE가 척살단에 합류하면서 Outfit8TSB는 척살단 주요 멤버들에게 의해 세력이 와해되었다. 결국 Outfit8TSB가 PPAG를 접은 뒤, 메모리 문제와 잭플과의 관계 악화로 인해 적용했었던 아스타틴의 코어 플러그인인 R01을 삭제하면서 계열 분리를 선언했다. 이후 안 하고 있었던 바니팜에서 인맥을 쌓고 결국 아무 공지도 없이 서버 운영을 잠깐 중단하고 전향했다. 반면 아스타틴은 척살단에 합류한 뒤 디스코드 Only 서버가 된 후 몰락하여 무정부 계열에서 이탈했다.
 
 === 결과 ===
-아스타틴과의 결별과 바니팜과의 인연으로 인해 아프록시마스터의 성향이 완전히 뒤집혔다.
+아스타틴과의 결별과 바니팜과의 인연으로 인해 아프록시마스터의 성향은 일부 보수적 이념이 섞이기는 했지만 완전히 진보로 뒤집혔다.
 
 
 == 2025년 Approximaster Studios 2004 공식 서버 폐쇄 사건 ==
@@ -178,6 +178,8 @@ Outfit8TSB는 무정부의 플러그인화를 주장하였으나 주류 플레�
 <img width="945" height="187" alt="image" src="https://github.com/user-attachments/assets/b083ac40-6087-4a47-b669-d48f9a0ef136" />
 <img width="945" height="187" alt="image" src="https://github.com/user-attachments/assets/7ce728fd-88d1-43e7-b3bd-3c11ba797ae1" />
 <img width="1043" height="170" alt="image" src="https://github.com/user-attachments/assets/c6a85190-b4c7-4450-aa2b-b15fe3127671" />
+<img width="1043" height="170" alt="image" src="https://github.com/user-attachments/assets/5b52e828-3bfc-4b09-8536-f76603b63aab" />
+<img width="1043" height="170" alt="image" src="https://github.com/user-attachments/assets/3a216963-517a-41b8-b5d4-b61726f8717e" />
 
 
 리눅스 기반 거치형 기술중립성 유선방송-안테나 방송 수신 DVR 겸용 게임기다. 케이블과 VHS 비디오 테이프가 추가되어있는 블루레이 미디어 게임기로, 플로피 디스크 드라이브, 베이직 전용 데이타셋이 있고,
