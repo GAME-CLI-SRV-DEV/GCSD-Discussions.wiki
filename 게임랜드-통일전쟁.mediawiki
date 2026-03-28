@@ -2,8 +2,7 @@
 !colspan="6" | 게임랜드 통일전쟁
 |-
 |colspan="4"| 
-<img width="737" height="543" alt="image" src="https://github.com/user-attachments/assets/37fc92fa-7109-41aa-9a9b-13e50dbb4463" />
-<br />게임랜드 지상연합의 도시들을 마구잡이로 폭격하는 미국.
+
 |-
 !colspan="6" | 날짜
 |-
