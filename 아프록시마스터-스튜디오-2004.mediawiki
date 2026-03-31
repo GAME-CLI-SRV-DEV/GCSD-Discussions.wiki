@@ -228,7 +228,7 @@ Outfit8TSB는 무정부의 플러그인화를 주장하였으나 주류 플레�
 |}
 
 사이트 구상 모습<br />
-<img width="683" height="732" alt="image" src="https://github.com/user-attachments/assets/740c15e9-9b57-4850-ae7f-85e7158a625e" />
+<img width="683" height="732" alt="image" src="https://github.com/user-attachments/assets/740c15e9-9b57-4850-ae7f-85e7158a625e" /><br />
 아프록시마스터 팀에서 개설할 예정이었던 마인크래프트 서버였다.<br />
 Eaglercraft와 이메일 주소 시스템을 사용하는 탓에 FastLogin을 통해 오프라인 서버로 구동되는 시스템이었으나<br />
 26.1 업데이트가 발표되면서 취소된다.<br />
