@@ -177,6 +177,7 @@ Outfit8TSB는 무정부의 플러그인화를 주장하였으나 주류 플레�
 = 출시 예정인 서비스, 기기 =
 
 == 게임기 ==
+<img width="1043" height="170" alt="image" src="https://github.com/user-attachments/assets/b2cd6373-7fbf-4b63-a1fb-cebb4d941c73" />
 <img width="1043" height="170" alt="image" src="https://github.com/user-attachments/assets/a8406f46-9722-4c01-8ead-9e992b71f541" />
 <img width="1043" height="170" alt="image" src="https://github.com/user-attachments/assets/b4e093aa-b0d5-4d9e-b40e-7f982495acbb" />
 <img width="1043" height="170" alt="image" src="https://github.com/user-attachments/assets/b2f6b932-9997-4f3f-a956-751c9b4279b4" />
@@ -187,6 +188,8 @@ Outfit8TSB는 무정부의 플러그인화를 주장하였으나 주류 플레�
 <img width="1043" height="170" alt="image" src="https://github.com/user-attachments/assets/5b52e828-3bfc-4b09-8536-f76603b63aab" />
 <img width="1043" height="170" alt="image" src="https://github.com/user-attachments/assets/3a216963-517a-41b8-b5d4-b61726f8717e" />
 <img width="1043" height="170" alt="image" src="https://github.com/user-attachments/assets/19decfe0-969c-486b-9c7c-84a1a4679ec3" />
+<img width="1043" height="170" alt="image" src="https://github.com/user-attachments/assets/82d77888-190d-4b55-bdaf-0047a6c4a8ad" />
+<img width="1043" height="170" alt="image" src="https://github.com/user-attachments/assets/be9fd0a3-9563-40f1-be05-da531c074a2a" />
 
 
 리눅스 기반 거치형 기술중립성 유선방송-안테나 방송 수신 DVR 겸용 게임기다. 케이블과 VHS 비디오 테이프가 추가되어있는 블루레이 미디어 게임기로, 플로피 디스크 드라이브, 베이직 전용 데이타셋이 있고,
@@ -203,7 +206,9 @@ Outfit8TSB는 무정부의 플러그인화를 주장하였으나 주류 플레�
 기획당시 모델은 VHS를 지원하지 않았다. 이후 높이가 높아지고 크기가 줄어든 모습으로 바뀌었다가, 이후 데이타셋 부분이 하단에서 상단 왼쪽으로 옮겨가면서 길이가 늘어나고 높이가 작아졌으며 VHS 사양이 6헤드 하이파이가 되었다. 이후 EGS가 8헤드 하이파이 규격이 되면서 DVD 모양을 딴 모습이 되었다.
 
 두 사양 모두 카트리지 디스크가 제공된다. 카트리지 시동 디스크는 이지에스 상단의 카트리지/데이타셋 삽입부를 작동시킨다. 구동되는 디스크는 뉴온(엑스티바 게임기에서 쓰이는 그것이다.), 3DO, BD LIVE 등등. GPL을 앞세워 콘솔 시장에 상대한다.
+<br />
 <img width="151" height="558" alt="image" src="https://github.com/user-attachments/assets/4107898f-336e-4956-8bf8-cd63f0c51af8" />
+<br />
 동봉되는 리모컨이다.
 == 여담 ==
 이지에스 두 모델이 Outfit8 컬러풀 세계관에 출연한다.
