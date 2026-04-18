@@ -1,0 +1,31 @@
+{| class="wikitable" style="text-align: center; color: green;"
+!colspan="6" | 게임랜드-스피곳 대전쟁
+|-
+|colspan="4"| <img width="1200" height="720" alt="image" src="https://github.com/user-attachments/assets/96e123f2-0bd9-4bdb-becd-d2082cc1f5dd" />파괴된 시드니 보초.
+|-
+!colspan="6" | 날짜
+|-
+!colspan="6" | 2025년 12월 30일 ~ 2026년 1월 12일
+|-
+!colspan="6" | 원인
+|-
+!colspan="6" | 스피곳 공화국의 게임랜드 정부 전복 음모
+|-
+!colspan="6" | 교전국
+|-
+colspan="3"| 게임랜드 공화국<br /> 파이브아이즈<br /> 이란(이슬람 공화국 기술 지원)<br /> 아랍 에미리트 연합국<br /> 호주이슬람연맹<br /> 호주자유연맹당
+| colspan="3"| 스피곳 공화국<br /> 스피곳 유한책임회사<br /> 연합(호주)<br /> 자유당(호주)<br /> 국민당(호주)<br /> 포지 유한책임회사
+|-
+!colspan="6" | 지휘관
+|-
+colspan="3"| 게임랜드 공화국 대통령 로빈(놀러와 마이홈) <br /> 미미가 섬 주지사 "킹"<br /> 버섯 왕국 주지사 피치 토드스툴<br /> 호주 자치령 총독 스트라이프 힐러(블루이) <br /> 호주 공화국 대통령 밴디트 힐러(블루이)<br /> 호주 연방 총리 앤서니 노먼 앨버니지<br />호주 황제 패트 리트리버<br />
+| colspan="3"| 스피곳 공화국 대통령 md_5<br /> 스피곳 CEO Puremin0rez
+|-
+!colspan="6" | 결과
+|-
+!colspan="6" | 게임랜드 공화국의 대승<br /> 
+|-
+!colspan="6" | 영향
+|-
+!colspan="6" | 호주 국토 황폐화
+|}
