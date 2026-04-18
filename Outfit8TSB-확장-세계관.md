@@ -1,4 +1,4 @@
-[ViewCable](https://github.com/GAME-CLI-SRV-DEV/GCSD-Discussions/wiki/뷰케이블(확장세계관)) - 게임랜드 조이스틱레드존상업지구에 소재한 View멀티미디어 인터내셔널의 케이블 회사. 2025년 파란방송 참여 이후 ViewPARAN 서비스를 시작한다.
+[ViewCable](https://github.com/GAME-CLI-SRV-DEV/GCSD-Discussions/wiki/ViewMultimedia) - 게임랜드 조이스틱레드존상업지구에 소재한 View멀티미디어 인터내셔널의 케이블 회사. 2025년 파란방송 참여 이후 ViewPARAN 서비스를 시작한다.
 
 [(구)파란방송](https://github.com/GAME-CLI-SRV-DEV/GCSD-Discussions/wiki/파란방송(1991)(확장세계관)) - KT와 TeleBLUE가 1995년 출시한 중계방송 서비스. 한국의 TeleBLUE 지부 격이었으나 1998년 파란국제유선방송 설립이후 파란국제유선방송 영향력이 약해지자 2005년 파란커뮤니케이션으로 합병.
 
