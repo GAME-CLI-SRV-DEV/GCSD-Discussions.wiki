@@ -25,9 +25,70 @@ HDHomeRun 시리즈
 2026년 국제 경주 협회 월드 그랑프리에서 피스톤 컵 팀들과 함께 게임랜드 단일팀으로 출전했다. 반면 미국은 컴캐스트 스펙타코어 단일 팀으로 출전했다. 
 
 == 작중 행적 ==
-출발 직후 1위를 기록 중이었으나 나스카 레이서들의 난폭운전으로 순위표가 갑자기 폭락하면서 미국 나스카 팀들에게 추월당하고 만다.
+출발 직후 1위를 기록 중이었으나 나스카 레이서들의 난폭운전으로 순위표가 갑자기 폭락하면서 미국 나스카 팀들에게 추월당해 미국 컴캐스트에게 1위를 빼앗기고 만다.
+이후 우미카가 레이서들을 겨우 따돌리면서 1위를 재탈환했다.
 
-= 한국 법인 =
-{|
+= 한국 법인 파란인터넷플러스 =
+
+{| class="wikitable" style="text-align: center; color: green;"
+!colspan="6" | 파란인터넷플러스
+|-
+|colspan="4"| 
+<img width="227" height="57" alt="image" src="https://github.com/user-attachments/assets/97d8968e-02cc-4d09-8307-d11309a04610" />
+<img width="268" height="57" alt="image" src="https://github.com/user-attachments/assets/c0fc8138-7316-48b5-be2e-ec149830ee75" />
+|-
+|rowspan="2"| 한국 법인명
+|-
+| (주)파란인터넷플러스
+|-
+|rowspan="2"| 모회사
+|-
+| (주)플러스퍼펙트
+|-
+|rowspan="2"| 설립일
+|-
+| 2025년 11월 20일 파란방송2025모집스팩1호 <br /> 2025년 11월 13일 인터넷플러스유선방송시스템
+|-
+|rowspan="2"| 주주
+|-
+| 플러스퍼펙트, 파란방송 각각 50%
+|}
+
+2019년 플러스커뮤니케이션이 2022년 네이버스마트와 합병해 설립되었다. <br />
+2025년 방송 사업부를 인터넷플러스유선방송시스템으로 분사하고 인터넷플러스유선방송시스템을 파란방송2025모집스팩1호와 합병하였다. <br />
+2025년 11월 20일 인터넷 사업부만 남은 인터넷플러스와 일본단독법인 플러스JSAT를 합병하기위해 A홀딩스에 플러스JSAT 일부를 매각한다음 플러스퍼펙트 도관회사를 차려 인터넷플러스를 합병하면서 플러스퍼펙트로 재출범했다.
+
+= 한국-일본 법인 플러스퍼펙트 =
+
+{| class="wikitable" style="text-align: center; color: green;"
+!colspan="6" | PLUSPerfect Japan
+|-
+|colspan="4"| 
+<img width="416" height="57" alt="image" src="https://github.com/user-attachments/assets/f824b8bb-1bad-4540-9843-e6469483b4f2" />
+<img width="397" height="57" alt="image" src="https://github.com/user-attachments/assets/112d350c-8ab6-4f06-a35f-0828f17ddf41" />
+|-
+|rowspan="2"| 한국 법인명
+|-
+| (주)플러스퍼펙트인터넷시스템
+|-
+|rowspan="2"| 일본 법인명
+|-
+| VM플러스퍼펙트CATV(주), VM플러스퍼펙트IPTV(주)
+|-
+|rowspan="2"| 설립일
+|-
+| 2025년 11월 20일 A홀딩스-뷰멀티미디어의 합작으로 설립
+|-
+|rowspan="2"| 국내주주
+|-
+| 네이버, 뷰멀티미디어 각각 50%
+|-
+|rowspan="2"| 일본주주
+|-
+| A홀딩스, 뷰멀티미디어 각각 50%
+|-
+|rowspan="2"| 모회사
+|-
+| 뷰멀티미디어
 |}
 
