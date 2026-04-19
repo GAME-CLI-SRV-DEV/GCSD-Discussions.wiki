@@ -13,13 +13,15 @@ ViewMultimedia는 위성방송과 유선방송서비스를 동시에 개시하�
 따라서 안 쓰이는 스마트카드 슬롯에 위성방송 스마트카드만 삽입하면 QAM 전용기기에서 재송신되는 채널은 QAM채널 -1번으로 대응된다. 뷰팰에서는 위성 수신이 가능하여 238(SAT)로 표기된다.
 
 = 사용된 수신기 =
-Explorer 8300 스마트카드 모델
-Explorer 8600 스마트카드 모델
-DCX 시리즈
-DCT 시리즈(전용 케이블카드 어댑터 제공)
-TiVo 시리즈 1-3
-ViewPal 시리즈
-HDHomeRun 시리즈
+Explorer 8300 스마트카드 모델<br />
+Explorer 8600 스마트카드 모델<br />
+DCX 시리즈 <br />
+DCT 시리즈(전용 케이블카드 어댑터 제공) <br />
+TiVo 시리즈 <br />
+ViewPal 시리즈 <br />
+HDHomeRun 시리즈 <br />
+Pace 셋탑박스 (전용 케이블카드-스마트카드 어댑터 제공)<br />
+삼성전자 SMT-C5320 외<br />
 
 = ViewPal =
 <img width="718" height="132" alt="image" src="https://github.com/user-attachments/assets/ca8a5087-0b55-4905-9c03-c22d668b8553" />
