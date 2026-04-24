@@ -26,8 +26,41 @@
 |}
 
 = 시작 =
-2007년 12월 미국 방송사, UIP, 미국 아동 방송사와 GoAnimate내의 커뮤니티들이 참여하여 GoStudio Corp.를 설립하고 GPB의 참여를 통해 WXGA의 TV to Go가 설립되었다.
-2008년부터는 만화간 캐릭터들이 서로 만화에서 만나는 방송이 생기고, 이후 TVtoGo는 TelevisionGo로 이름을 바꾸었다.
-2012년, 편성표가 많아지고 많아지면서 캐릭터들이 방송에서 만나는 경우가 잦아졌다.
+2007년 12월 미국 방송사, UIP, 미국 아동 방송사와 GoAnimate내의 커뮤니티들이 참여하여 합작회사 GoStudio Corp.를 설립하고 여기서 TV to Go 주식회사가 설립되었다. TV to Go 주식회사는 GPB와 합작해 WXGA-CTV 호출부호를 부여받아 방송을 시작했다.
+2008년부터는 크로스오버 방송이 생겨나고, 이후 TVtoGo는 TelevisionGo로 이름을 바꾸었다.
+2012년, GoAnimateTV로 한번 변경되면서 크로스오버 방송편성이 잦아졌다.
 하지만 2015년부터 GoAnimate 구버전 서비스 종료 사태로 인해 GoStudio가 망할 뻔했다. 이때 GoAnimate TV와 VYOND TV가 같은 로고를 사용했다.
-이후 2018년에는 GoStudio가 사용하였던 GoAnimate4Schools까지 서비스를 종료하고는 2019년에 VYOND LEGACY까지 서비스를 종료, 결국 GoAnimate TV는 방송을 종료하고 휴업을 하게 되었다. 이후 GoAnimate Remastered TV, Wrapper TV가 생겨났으나 막히면서 GoAnimate TV의 휴방이 길어졌다. 2021년에서야 Wrapper Offline을 사용해 겨우 부활했지만, 2023년 APX에 인수, 이후 Get Ungrounded Trivia에서 진행자의 편파적 진행 및 태도 때문에 APX가 GoStudio를 해체시키고 GoAnimate TV를 게임랜드 소재 법인 A-Service에 합병하면서 GoAnimateTV는 역사 속으로 사라졌다.
+이후 2018년에는 GoStudio가 사용하였던 GoAnimate4Schools까지 서비스를 종료하고는 2019년에 VYOND LEGACY까지 서비스를 종료, 결국 GoAnimate TV는 방송을 종료하고 휴업을 하게 되었다. 이후 GoAnimate Remastered TV, Wrapper TV가 생겨났으나 막히면서 GoAnimate TV의 휴방이 길어졌다. 2021년에서야 Wrapper Offline을 사용해 겨우 부활, 2023년 아프록시마스터 스튜디오 2004 아래 2B2T TV에 인수되었다. 이후 Get Ungrounded Trivia에서 진행자의 편파적 진행 및 태도 때문에 APX가 GoStudio를 해체시키고 GoAnimate TV를 게임랜드 소재 법인 A-Service에 합병하면서 GoAnimateTV는 역사 속으로 사라졌다.
+
+= 한국 법인 =
+{| class="wikitable"
+!colspan="6"| SBC-TV
+|-
+|colspan="2"| 
+<img width="527" height="239" alt="image" src="https://github.com/user-attachments/assets/14f0569e-50c5-45df-83ec-ad729ec76c95" />
+|-
+|법인명
+| (주)서현방송 -> (주)미래에셋기업인수목적6호 -> (주)에이엠에스미디어제2방송
+|-
+|모회사
+| SBS -> (주)서현(VYOND 한국공식파트너) -> SBS -> 2비2티에이엠에스미디어
+|-
+| 구 법인 등록일
+| 2014년 1월 2일
+|-
+| SPAC 법인 등록일
+| 2022년 12월 24일
+|-
+| 구 법인 해산일
+| 2022년 12월 25일
+|-
+| SPAC 법인 해산일
+| 2025년 6월 1일
+|}
+
+= 설립 =
+2014년 서현시스템, 지상파3사, GoAnimate TV Corp., 그 외 회사들이 합작회사 "(주)서현방송"을 설립하고 호출부호 HLKZ를 부여받았다. <br />
+2018년 서현시스템이 VYOND와 공식파트너를 맺어 모회사 권한이 서현시스템으로 양수되었다.<br />
+2021년 서현시스템의 (주)서현 법인전환으로 모회사 권한이 SBS로 다시 양수되었다.<br />
+2023년 GoAnimate TV Corp.의 법인매각으로 미래에셋스팩6호를 통해 모회사 권한이 2B2T AMS Media로 양수되었다. 이후 법인명이 (주)에이엠에스미디어제2방송으로 변경되었다. 이와동시에 스팩에 합병된 기존 서현방송 법인은 말소되었다.
+2025년 2B2T TV의 운영을 관할하던 (주)에이엠에스미디어제1방송이 (주)에이엠에스미디어제2방송을 합병하였다. 당시 선거방송 2일을 남짓하고 합병했기에 당연히 SBC 국민선택 2025는 송출되지 않았고 2K2R국민선택2025는 A-Service 국민선택 2025로 개칭되어 발표되었다.
