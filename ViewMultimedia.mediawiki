@@ -36,7 +36,32 @@ View멀티미디어가 운영체제를 제작한 DVR이다. 웹 브라우징 뿐
 출발 직후 1위를 기록 중이었으나 나스카 레이서들의 난폭운전으로 순위표가 갑자기 폭락하면서 미국 나스카 팀들에게 추월당해 미국 컴캐스트에게 1위를 빼앗기고 만다.
 이후 우미카가 레이서들을 겨우 따돌리면서 1위를 재탈환했다.
 
-= 한국 법인 파란인터넷플러스 =
+= 한국 법인 인터넷플러스 =
+{| class="wikitable" style="text-align: center; color: green;"
+!colspan="6" | 인터넷플러스(구)
+|-
+|colspan="4"| 
+|-
+|rowspan="2"| 법인명
+|-
+| (주)인터넷플러스
+|-
+|rowspan="2"| 모회사
+|-
+| (주)네이버 -> 뷰멀티미디어
+|-
+|rowspan="2"| 설립일
+|-
+| 2019년 (주)네이버스마트시스템
+|-
+|rowspan="2"| 해체일
+|-
+| 2025년 A홀딩스와의 합작을 통해 농협스팩7호 설립 및 (주)플러스퍼펙트인터넷시스템 출범
+|-
+|rowspan="2"| 주주
+|-
+| 뷰멀티미디어 100%
+|}
 
 {| class="wikitable" style="text-align: center; color: green;"
 !colspan="6" | 파란인터넷플러스
@@ -45,7 +70,7 @@ View멀티미디어가 운영체제를 제작한 DVR이다. 웹 브라우징 뿐
 <img width="227" height="57" alt="image" src="https://github.com/user-attachments/assets/97d8968e-02cc-4d09-8307-d11309a04610" />
 <img width="268" height="57" alt="image" src="https://github.com/user-attachments/assets/c0fc8138-7316-48b5-be2e-ec149830ee75" />
 |-
-|rowspan="2"| 한국 법인명
+|rowspan="2"| 법인명
 |-
 | (주)인터넷플러스
 |-
@@ -81,7 +106,7 @@ View멀티미디어가 운영체제를 제작한 DVR이다. 웹 브라우징 뿐
 |-
 |rowspan="2"| 일본 법인명
 |-
-| VM플러스퍼펙트CATV(주), VM플러스퍼펙트IPTV(주)
+| VM플러스퍼펙트CATV(주), VM플러스퍼펙트IPTV(주), VM플러스퍼펙트JSAT(주)
 |-
 |rowspan="2"| 설립일
 |-
@@ -100,5 +125,4 @@ View멀티미디어가 운영체제를 제작한 DVR이다. 웹 브라우징 뿐
 | 뷰멀티미디어
 |}
 
-구 PLUSJSAT-PLUSCATV와 iPLUS의 합병으로 설립했다. PLUSJSAT/CATV를 A홀딩스에 50% 넘기고
-신 법인을 네이버-뷰멀티미디어 합작회사로 다시 신설해 합병된다. 플러스퍼펙트인터넷시스템 한국법인의 방송시스템은 인터넷플러스 신법인으로 분리합병되었기 때문에 일본법인만 CATV/위성방송을 지원하고있다.
+구 PLUSJSAT-PLUSCATV(플러스커뮤니케이션재팬)와 iPLUS(인터넷플러스)의 합병으로 설립했다. PLUSJSAT/CATV를 A홀딩스에 50% 넘기고 신 법인(한국 법인)을 네이버-뷰멀티미디어 50%로 스팩을 통해 합병된다. 플러스퍼펙트인터넷시스템 한국법인의 방송시스템은 인터넷플러스 신법인으로 분리합병되었기 때문에 일본법인만 CATV/위성방송을 지원하고있다. 
