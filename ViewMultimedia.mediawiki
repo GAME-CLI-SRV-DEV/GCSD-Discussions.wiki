@@ -22,7 +22,9 @@ TiVo 시리즈 <br />
 ViewPal 시리즈 <br />
 HDHomeRun 시리즈 <br />
 Pace 셋탑박스 (전용 케이블카드-스마트카드 어댑터 제공)<br />
-삼성전자 SMT-C5320 외<br />
+삼성전자 SMT-C5320 <br />
+다산 DAS-H965K
+다산 DAS-H910S/휴맥스 DVR-H910S - 동일모델이다. 이거는 아예 위성수신기.
 
 = ViewPal =
 <img width="718" height="132" alt="image" src="https://github.com/user-attachments/assets/ca8a5087-0b55-4905-9c03-c22d668b8553" />
