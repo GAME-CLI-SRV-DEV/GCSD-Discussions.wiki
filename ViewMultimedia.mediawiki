@@ -75,7 +75,7 @@ View멀티미디어가 리눅스 기반으로 운영체제를 제작한 DVR이�
 <img width="227" height="57" alt="image" src="https://github.com/user-attachments/assets/97d8968e-02cc-4d09-8307-d11309a04610" />
 <img width="268" height="57" alt="image" src="https://github.com/user-attachments/assets/c0fc8138-7316-48b5-be2e-ec149830ee75" />
 |-
-|rowspan="2"| 망명
+|rowspan="2"| 망 이름
 |-
 | (주)파란방송 ViewMultimedia중립방송망
 |-
@@ -94,6 +94,9 @@ View멀티미디어가 리눅스 기반으로 운영체제를 제작한 DVR이�
 
 2019년 플러스커뮤니케이션이 2022년 네이버스마트와 합병해 설립되었다.
 
+2004년 플러스커뮤니케이션 당시, 스카이라이프와 계약을 맺고 무궁화 위성을 임차하여 케이블 방송과 위성방송을 병기했다. 이로 인해 플러스커뮤니케이션에는 챔프와 애니원이 있는 진풍경이 있다.
+
+2025년에는 인터넷플러스 지분 반을 네이버에 돌려주었다.
 = 한국-일본 법인 플러스퍼펙트 =
 
 {| class="wikitable" style="text-align: center; color: green;"
