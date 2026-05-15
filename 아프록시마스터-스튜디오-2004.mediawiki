@@ -74,6 +74,8 @@ Mojang 측에서 버전 번호 개편안을 발표했다. 슬라임펀 개발 �
 2026년 아프록시마스터 스튜디오가 SMG4, 머더 드론, 메타러너, 선셋 파라다이스, 어메이징 디지털 서커스 팬덤을 제외한 글리치 프로덕션과의 팬덤 관계를 단절할 예정이다.
 
 Deviantart에 올라온 APX의 선언문이다.
+
+이후 Github에서 추가공지를 밝혔고 결국 기존 연재처인 네이버 블로그 내부에서 타 영상이랑 직결하는 시리즈가 5월 16일 게시 중단된다.
 <blockquote>
 on 2026-6-5, we will cut all fan relationship with Glitch Productions Pty Ltd(Not Including SMG4, Meta runner, murder drones and TADC as this was subcontract).<br />
 
