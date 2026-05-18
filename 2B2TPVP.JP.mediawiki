@@ -1,0 +1,34 @@
+12월 24일 녹양출판사에 인수합병된 서버. JPN.GG/A-GAMES로 호스팅하였다.
+
+이 서버는 도메인을 Team Neko가 매입 후 주최한 버전을 다룬다.
+
+= 10월 =
+Team Neko 측에서 2b2tpvp.jp 서브도메인을 생성, 무정부와 PVP로 구별하였다.
+
+= 11월 =
+suginoko1이 Team Neko에 합류하였고 이를 통해 2b2tjb에서 서버를 광고하게 되었다. 채팅 접미사에 붙은 mc.2b2tpvp.jp join now를 보면 team neko인걸 바로 알 수 있다. 물론 그걸 녹양출판사 오너인 Outfit8TSB가 보았을 때는 Outfit8TSB가 Suzume1111한테 황금사과를 막 받고 있었다고. 이떄 suginoko1은 Oxygen9646에게 막 잡혀서 엔드 수정에 폭사당하는 것도 있다. 이후 12월 2B2TAE와 2B2TPVP.JP 두서버가 합병했고 Team NTRa와 Oxygen9646도 여기에 끼게 된다.
+
+= 12월 =
+이후 2022년 12월 25일 두 서버가 합병에 성공하였고 이후 2B2T에이이앤비이가 출범하였다. 하지만 아직도 도메인 대신 아이피를 쓰고 있었고, 서버 버전은 1.19.1에 머무르는 등 합병시너지를 내지 못했다.
+
+그 결과 Team NTRa와 Team Neko간 2B2T에이이앤비이 내에서 팀킬이 빈번했고 결국 2023년 2월 25일 suginoko1이 해킹을 당한 것으로 오인한 서버 운영자가 서버를 종료하였다.
+
+{|
+!colspan="30" | 마인크래프트 무정부 포괄 반IGN 서버
+|-
+|colspan="16" | 2B2T AE/아스타틴 2 <br/> (다중버전 무정부 플러그인 게임모드서버)
+|rowspan="14" | 2B2T에이이앤비이(반IGN 포괄 서버) <br/>
+|-
+|colspan="30" | TEAM NEKO - 2B2TPVP.JP <br/> (TEAM NEKO 산하 일본 CPVP 무정부서버)
+|-
+|colspan="30" | TEAM NTRA - 13.JPN.GG <br/> (mino3753을 주축으로 창립된 반IGN 연맹)
+|-
+|colspan="30" | TEAM NAKAFU882 <br/> (nakafu882를 주축으로 창립된 서버 연맹)
+|-
+|colspan="30" | 그 외 OXYGEN9646, SEISANPC911 등 
+|-
+|colspan="30" | NEW ANARCHY, OPTIMUM ANARCHY
+|-
+|colspan="30" | IMPERIAL EMPIRE CROSSPLAY BRANCH<br />(IMPERIUM)
+|}
+
