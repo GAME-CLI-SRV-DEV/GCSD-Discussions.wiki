@@ -1,0 +1,47 @@
+
+<img width="849" height="589" alt="image" src="https://github.com/user-attachments/assets/1ed70cf8-428a-47be-a4dc-3f7225029c22" /> <img width="849" height="589" alt="image" src="https://github.com/user-attachments/assets/5e77eebc-77dc-4673-bce3-8aaa92d59bc0" />
+
+{| class="wikitable" style="text-align: center; color: green;"
+!colspan="6" | 의정부시 직행좌석버스 G6200번
+|-
+!colspan="6" | 경기 편하G버스 P9405번
+|-
+|rowspan="1"| 기점 
+| 경기도 의정부시 녹양동(비석거리)
+|rowspan="1"| 종점
+| 서울특별시 송파구 신천동(잠실광역환승센터)
+|-
+|rowspan="1"| 운수사
+| 평안운수
+|rowspan="1"| 배차간격
+| 5-15분
+|-
+!colspan="6" | 경유지
+|-
+|colspan="2"| 윗버들개
+|colspan="2" rowspan="11"| 잠실광역환승센터 (GATE 22)
+|-
+|colspan="2"| 신도아파트앞
+|-
+|colspan="2"| 녹양힐스테이트아파트앞
+|-
+|colspan="2"| 의정부고등학교.법원.검찰청
+|-
+|colspan="2"| 경민대학
+|-
+|colspan="2"| 흥선브라운스톤.더샵파크에비뉴아파트
+|-
+|colspan="2"| 의정부시청.세무서
+|-
+|colspan="2"| 범골입구.상우고등학교
+|-
+|colspan="2"| 회룡역
+|-
+|colspan="2"| 장암주공2.5단지
+|}
+
+가상의 직행좌석 노선으로 모티브는 2021년 광역노선 심사에서 탈락한 녹양동/가능동-호원동/장암동-잠실역 노선이다. 프리미엄버스 운행시간은 7시~8시, 17시-18시다. 따라서, P9405은 G6200번에서 전산상 전세버스로 간주된다. 
+
+= 역사 =
+2020년 133번과 5번 감차 댓수를 사용하여 15대를 인가하여 공공버스 입찰을 통해 서울시의 허가를 받아 설립하였다. 15대 전체는 모두 대우 FX212로 굴러갔다. 기존에 쓰던 일반 차량은 의정부 구간을 운행하는 일반시내버스인 5-3이 이어받는다.
+
