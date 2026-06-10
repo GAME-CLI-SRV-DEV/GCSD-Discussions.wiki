@@ -1,0 +1,39 @@
+{|
+!colspan="60" | 아프록시마스터의 역사
+|-
+|rowspan="9" | Infinite Games(Crossplay) / Aurora Network<br/>
+|rowspan="4" | IGN/2B2TBE<br/>
+|-
+|colspan="16" | K2B2T / 아스타틴 <br/>
+|colspan="5" | 제4제국 / 아스타틴 2 / 구름골<br/>
+|-
+|colspan="16" | 2B2T AE / 아스타틴 국제판<br/> (다중버전 무정부 플러그인 게임모드서버)
+|rowspan="18" | 2B2T에이이앤비이(반IGN 포괄 서버, 국제서버) <br/>
+|rowspan="9" | AGC에이이앤비이 <br/> GCSD게임앤클라이언트
+|rowspan="10" | 아프록시마스터 스튜디오 2004
+|-
+|colspan="30" | TEAM NEKO - 2B2TPVP.JP <br/>
+|-
+|colspan="30" | TEAM NTRA - 13.JPN.GG <br/>
+|-
+|colspan="30" | TEAM NAKAFU882 <br/> (nakafu882를 주축으로 창립된 서버 연맹)
+|-
+|colspan="30" | 그 외 OXYGEN9646, SEISANPC911 등 
+|-
+|colspan="20" | NEW ANARCHY, OPTIMUM ANARCHY
+|-
+|colspan="20" | IMPERIAL EMPIRE CROSSPLAY BRANCH<br />(IMPERIUM)
+|}
+
+무정부 서버의 서버 연합체였던 2B2T AE를 설명한 문서. 현재는 와해되고 이후 국제플러그인민주연합이 임무를 승계받아 지금에 이른다.
+
+= 결성 =
+2021년 8월경 베드락 서버 길드 간 연합으로 결성되었다.<br />
+2022년 2월경 서버 결성을 통해 멤버들이 서버 운영 권한을 얻었다.<br />
+2022년 5월경 서버를 이관받은 녹양출판사가 Java 포트포워드 작업을 추가로 하여 Infinite Games Network AME라는 단체가 되었다. <br />
+2023년 2월경 Infinite Games Network AME가 와해되었다. 기존 IGN AME는 2B2T AE가 되었다.<br />
+2023년 9월경 Infinite Games Network DX로 화려한 부활에 성공했다. <br />
+2024년 7월경 서버만 청산되었다.<br />
+2024년 8월 서버가 리부트했다.<br />
+2024년 11월 리부트한지 몇달만에 과부하로 인해 리부트 서버는 즉시 셧다운되었다.<br />
+2024년 12월 교통정리를 시작하고 2025년 1월 새해를 맞아 녹양출판사를 아프록시마스터 스튜디오 2004로 통합하였다.<br />
