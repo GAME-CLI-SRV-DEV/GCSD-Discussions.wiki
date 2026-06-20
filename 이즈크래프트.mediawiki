@@ -1,7 +1,11 @@
 {| class="wikitable" style="text-align: center; color: green;"
 !colspan="6" | 이즈크래프트
 |-
-!colspan="4"| <img width="343" height="78" alt="image" src="https://github.com/user-attachments/assets/cb98709a-b001-43d2-bd49-ef51ea63a47d" />
+!colspan="4"| 
+<img width="344" height="78" alt="image" src="https://github.com/user-attachments/assets/f2bbedc7-2672-45aa-8ba8-93011543b987" />
+|-
+|rowspan="1"| 주소
+| iscraft.iptime.org
 |-
 |rowspan="1"| 버전
 | 1.5.2
@@ -82,5 +86,11 @@ EULA 논란으로 버텨내기에는 버거웠는지 결국 이즈크래프트�
 
 = 그 이후 =
 이즈크래프트의 현실 카페가 개설되었다.<br />
-이후 유저들이 힘을 합쳐 이즈크래프트의 현실을 기반으로 푸유를 대표로 하여 이즈크래프트의 후신, 이즈크래프트 "리턴즈" 서버가 신설되고, 접속자가 50명을 넘어갔으나, 자금 부족 및 시간 문제, 그리고 운영자인 푸유의 학업문제로 종료되었다. 그렇게 이즈크래프트의 역사는 끝났다. 기존에 쓰던 이즈크래프트 카페는 이즈크래프트 리턴즈 팀이 양수한 상태.\
+이후 유저들이 힘을 합쳐 이즈크래프트의 현실을 기반으로 푸유를 대표로 하여 이즈크래프트의 후신, 이즈크래프트 "리턴즈" 서버가 신설되고, 접속자가 50명을 넘어갔으나, 자금 부족 및 시간 문제, 그리고 운영자인 푸유의 학업문제로 종료되었다. 그렇게 이즈크래프트의 역사는 끝났다. 기존에 쓰던 이즈크래프트 카페는 이즈크래프트 리턴즈 팀이 양수한 상태.<br />
 아프록시마스터 스튜디오 2004 또한 이즈크래프트 기능을 일부 통합한 야생 무정부 국가전쟁 서버인 "MB" 서버 등을 신설해 아프록시마스터 온라인에 포함하는 것으로 계획되었으나 서버 계획 자체가 무산되었다. 공교롭게도 야인시대 패러디 겸 MB 서버 백스토리인 내전시대 8화-마지막화에서 전신인 이즈크래프트 서버 운영팀이 대놓고 테러집단으로 나온다. 후신격 서버가 전신격 서버를 까버린 셈.
+
+= 추가 자료 =
+<img width="344" height="78" alt="image" src="https://github.com/user-attachments/assets/f2bbedc7-2672-45aa-8ba8-93011543b987" />
+<img width="343" height="78" alt="image" src="https://github.com/user-attachments/assets/cb98709a-b001-43d2-bd49-ef51ea63a47d" /><br />
+아래 이미지를 기반으로 재구성한 이즈크래프트 로고이다.
+<img width="956" height="300" alt="image" src="https://github.com/user-attachments/assets/b522cf81-03ed-4406-b647-6e8ddfaeeeba" />
