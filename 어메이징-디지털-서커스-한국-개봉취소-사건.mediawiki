@@ -200,4 +200,4 @@ TADC 한국-터키 커뮤니티 외
 타 국가 팬덤도 불편을 호소했다.
 
 = Note =
-<reference />
+<references />
