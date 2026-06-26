@@ -29,8 +29,7 @@ O7GS를 이어 받은 Outfit7TSB 출판부문이다.
 2022년 5월 5일 서버이관신설
 
 초기 운영자
-.CensingSmile123(BE: CensingSmile123),
-fardaccount69(BE: WasabiBOBBY9288), *SAM9993550(BE: SAM9993550)
+"*CensingSmile123"(BE: CensingSmile123), "fardaccount69"(BE: WasabiBOBBY9288), "*SAM9993550"(BE: SAM9993550)
 
 베드락은 *표 구분. 서버내에서 구분할 때 Floodgate 기본세팅인 "."를 사용했다. 따라서 Outfit8TSB의 베드락 계정 가상유저명은 ".CensingSmile123"이다.
 = 전성기? =
