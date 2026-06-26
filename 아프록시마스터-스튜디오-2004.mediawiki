@@ -2,7 +2,7 @@
 {| class="wikitable" style="text-align: center; color: green;"
 !colspan="6" | Approximaster Studios 2004
 |-
-|colspan="4"| <img width="624" height="53" alt="image" src="https://github.com/user-attachments/assets/60f4441c-0d86-4a44-8eb9-8243f360a0ae" />
+!colspan="4"| <img width="624" height="53" alt="image" src="https://github.com/user-attachments/assets/60f4441c-0d86-4a44-8eb9-8243f360a0ae" />
 |-
 |rowspan="2"| 결성
 |-
@@ -231,7 +231,7 @@ we are so sorry that we had to do this.<br />
 
 = 출시 예정인 서비스, 기기 =
 
-== 게임기 ==
+== 이지에스 100(원본) ==
 <img width="1043" height="170" alt="image" src="https://github.com/user-attachments/assets/b2cd6373-7fbf-4b63-a1fb-cebb4d941c73" />
 <img width="1043" height="170" alt="image" src="https://github.com/user-attachments/assets/a8406f46-9722-4c01-8ead-9e992b71f541" />
 <img width="1043" height="170" alt="image" src="https://github.com/user-attachments/assets/b4e093aa-b0d5-4d9e-b40e-7f982495acbb" />
@@ -259,7 +259,7 @@ we are so sorry that we had to do this.<br />
 기획당시 모델은 VHS를 지원하지 않았다. 이후 높이가 높아지고 크기가 줄어든 모습으로 바뀌었다가, 이후 데이타셋 부분이 하단에서 상단 왼쪽으로 옮겨가면서 길이가 늘어나고 높이가 작아졌으며 VHS 사양이 6헤드 하이파이가 되었다. 이후 EGS가 8헤드 하이파이 규격이 되면서 DVD-VCR 통합기기 모양을 딴 모습이 되었다.
 
 카트리지 디스크가 제공된다. 카트리지 시동 디스크는 이지에스 상단의 카트리지/데이타셋 삽입부를 작동시킨다. 구동되는 디스크는 뉴온(삼성 엑스티바에서 쓰이는 게임 프로세서다.), 3DO(LG얼라이브에서 쓰이는 게임 프로세서다.), BD LIVE 등등.
-또한 GPLv3+ 멀티라이선싱을 앞세워 콘솔 시장에 상대한다. 사실상 인디 게임용 콘솔이라 봐도 무방할 정도. 하지만 기술적 문제로 출시를 취소하여 이 게임 콘솔은 세계관에서만 있는 환상의 콘솔로 남게되었다.
+또한 GPLv3+ 멀티라이선싱을 앞세워 콘솔 시장에 상대한다. 사실상 인디 게임용 콘솔이라 봐도 무방할 정도. 하지만 기술적 문제로 출시를 취소하여 이 게임 콘솔은 세계관에서만 있는 환상의 콘솔로 남게되었다, 이후 플레이어를 디스크 시스템으로 롤백할 예정이다.
 
 <img width="151" height="558" alt="image" src="https://github.com/user-attachments/assets/3dae7314-c342-4fff-bd9a-4de2ecf73dcb" />
 
