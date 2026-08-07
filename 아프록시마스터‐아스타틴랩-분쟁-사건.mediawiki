@@ -2,8 +2,8 @@
 !colspan="6" | APX-아스타틴 갈등
 |-
 |colspan="4"| 
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/d277110f-928c-4794-88c2-7d9f3548a62d" />
-
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/d277110f-928c-4794-88c2-7d9f3548a62d" /> <br />
+당시 아프록시마스터 마크형 로고컬러는 핑크-블루 계열, 워드로고는 무지개였다. 반면 아스타틴은 워드로고든 마크형 로고든 다 보라색.
 |-
 !colspan="6" | 날짜
 |-
