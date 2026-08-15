@@ -125,24 +125,6 @@ we are so sorry that we had to do this.<br />
 |-
 | APX국제플러그인모드서버길드민주동맹연합(해산)
 |}
-{|
-!colspan="6" | 대한민국의 정치단체
-|-
-| (창설)
-|rowspan="3" |APX국제플러그인모드서버길드민주동맹연합
-|rowspan="2" | (해산)
-|-
-| 아프록시마스터 스튜디오 2004 
-|-
-| 매직랜드
-| 국제플러그인모드서버길드민주동맹연합(재창설)
-|-
-| (재창설)
-|rowspan="3" |국제플러그인모드서버길드민주동맹연합
-|rowspan="3" | (현재)
-|-
-| APX국제플러그인모드서버길드민주동맹연합(해산)
-|}
 
 {| class="wikitable" style="text-align: center; color: green;"
 !colspan="6" | 국제플러그인모드서버길드민주동맹연합
