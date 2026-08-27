@@ -1,0 +1,42 @@
+
+{| class="wikitable" style="text-align: center; color: green;"
+!colspan="6" | ViewMultimedia Minecraft Launcher
+|-
+!colspan="4"| 
+<img width="2000" height="1125" alt="image" src="https://github.com/user-attachments/assets/3472fc62-687f-4427-a96f-69688fe84f6e" />
+
+|-
+|rowspan="2"| 출시일
+|-
+| 2020년
+|-
+|rowspan="2"| 개발
+|-
+| 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 주식회사, 뷰게임넷 유한책임회사
+|-
+|rowspan="2"| 소속 
+|-
+| ViewMultimedia Game Networks(약칭 뷰게임넷)
+|-
+|rowspan="2"| 소유권
+|-
+| 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈
+|}
+
+뷰멀티미디어와 뷰게임넷에서 만들고 운영하는 마인크래프트 런처.
+
+= Minecraft Bedrock Edition =
+베드락 에디션은 런처를 거치지 않고 실행되는데
+사실이건 뷰멀티미디어 하이퍼링크 시스템이다. 뷰게임넷 유한책임회사가 MS와 제휴와 들어갔기 때문.
+== Minecraft Bedrock Edition Multiversion ==
+단, 이 기능을 켜면 LeviLauncher가 켜진다.
+= Minecraft Java Edition =
+자바에디션은 배치파일 형태/웹 형태로 실행한다.
+사용되는 런처는 PrismLauncher.
+== Web Edition ==
+Eaglercraft와 제휴한 시스템이다. 다만 런처를 거치지 않고 뷰게임넷에서 실행되는데,<br />
+사실 이 런처는 뷰게임넷 게임 실행기 소유권 정책에 따라 뷰게임넷을 뷰멀티미디어 소유로 하고 게임사에 게임 서비스를 대여해주는 방식이라 저작권이 MS와 뷰멀티미디어 측에 있지만 소유권이 뷰멀티미디어 측에 있어서 Eaglercraft가 직권으로 넣어진 것이다.
+
+
+= 런처 팩 아이콘 =
+<img width="1310" height="654" alt="image" src="https://github.com/user-attachments/assets/b993a84c-9a02-4ff9-bf30-4ee074f5f1ac" />
