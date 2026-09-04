@@ -180,8 +180,29 @@ we are so sorry that we had to do this.<br />
 매직랜드(냥팜)
 
 === 아프록시마스터 스튜디오 2004 ===
+
 {| class="wikitable" style="text-align: center; color: green;"
-!colspan="6" | Approximaster Studios 2004
+!colspan="6" | Approximaster Studios 2004 에이이앤비이-애니메이션익스플로러
+|-
+|colspan="4"| <img width="624" height="53" alt="image" src="https://github.com/user-attachments/assets/60f4441c-0d86-4a44-8eb9-8243f360a0ae" />
+|-
+|rowspan="2"| 가입
+|-
+| 2026년 1월 24일(창설멤버)
+|}
+
+{| class="wikitable" style="text-align: center; color: green;"
+!colspan="6" | Approximaster Studios 2004 게임앤클라이언트
+|-
+|colspan="4"| <img width="624" height="53" alt="image" src="https://github.com/user-attachments/assets/60f4441c-0d86-4a44-8eb9-8243f360a0ae" />
+|-
+|rowspan="2"| 가입
+|-
+| 2026년 1월 24일(창설멤버)
+|}
+
+{| class="wikitable" style="text-align: center; color: green;"
+!colspan="6" | Approximaster Studios 2004 서버부문
 |-
 |colspan="4"| <img width="624" height="53" alt="image" src="https://github.com/user-attachments/assets/60f4441c-0d86-4a44-8eb9-8243f360a0ae" />
 |-
@@ -191,7 +212,7 @@ we are so sorry that we had to do this.<br />
 |-
 |rowspan="2"| 탈퇴
 |-
-| 2026년 8월 22일(서버부문)
+| 2026년 8월 22일
 |}
 
 2026년 1월 24일 창설멤버 3명으로 창설되었다. 하지만 강령을 발표하지 못했다.<br />
