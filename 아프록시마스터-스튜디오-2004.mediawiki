@@ -43,6 +43,9 @@ Approximaster Studios 2004 (2기): 2025-09-?? ~ 2026-01-01<br />
 
 코드스페이스를 사용할 당시 플레이잇 도메인을 썼는데, 서버가 옮겨질 때 아프록시마스터가 편법을 써서 아이피에 도메인을 강제 등록시켰다.
 
+= 서버 부문 =
+
+
 = 4차 서버 =
 이후 서버가 재개되고 Codespace를 잠시 사용했다. 하지만 잭플과 이념 차이로 충돌하게 된다.
 
@@ -111,7 +114,7 @@ we are so sorry that we had to do this.<br />
 !colspan="6" | 마인크래프트 서버/길드 연합
 |-
 | (창설)
-|rowspan="3" |APX국제플러그인모드서버길드민주동맹연합
+|rowspan="3" |APX국제플러그인모드서버길드민주동맹
 |rowspan="2" | (해산)
 |-
 | 아프록시마스터 스튜디오 2004 
@@ -123,7 +126,7 @@ we are so sorry that we had to do this.<br />
 |rowspan="3" |국제플러그인모드서버길드민주동맹연합
 |rowspan="3" | (현재)
 |-
-| APX국제플러그인모드서버길드민주동맹연합(해산)
+| APX국제플러그인모드서버길드민주동맹(해산)
 |}
 
 {| class="wikitable" style="text-align: center; color: green;"
