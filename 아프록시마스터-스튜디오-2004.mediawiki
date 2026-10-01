@@ -186,7 +186,7 @@ we are so sorry that we had to do this.<br />
 === 아프록시마스터 스튜디오 2004 ===
 
 {| class="wikitable" style="text-align: center; color: green;"
-!colspan="6" | 국제플러그인모드서버길드민주동맹연합 제2기 지도부 예비상임대표서버
+!colspan="6" | 국제플러그인모드서버길드민주동맹연합 제2기 지도부 상임대표서버
 |-
 !colspan="6" | 국제플러그인모드서버길드민주동맹연합 제2기 지도부 상임대표스튜디오
 |-
@@ -212,7 +212,7 @@ we are so sorry that we had to do this.<br />
 {| class="wikitable" style="text-align: center; color: green;"
 !colspan="6" | 국제플러그인모드서버길드민주동맹연합 제1기 지도부 상임대표서버
 |-
-!colspan="6" | Approximaster Studios 2004 에이이앤비이-애니메이션익스플로러 서버부문
+!colspan="6" | Approximaster Studios 2004 에이이앤비이-애니메이션익스플로러 서버윤영부문
 |-
 |colspan="4"| <img width="624" height="53" alt="image" src="https://github.com/user-attachments/assets/60f4441c-0d86-4a44-8eb9-8243f360a0ae" />
 |-
@@ -231,7 +231,6 @@ we are so sorry that we had to do this.<br />
 2026년 8월 21일, 결국 서버부문이 탈퇴처리되었다. 단, 개발부문은 그대로 남는다.<br />
 8월 22일 탈퇴등기가 완료된다. 탈퇴등기가 완료되면 국제서버연합은 Outfit8TSB 대표를 유지한 채 대표 서버가 직무대행에 들어간다.<br />
 8월 22일 0시부로 서버부문이 탈퇴처리되었다. 이로서 상임대표서버직은 공석이 되어 1기 지도부는 10월 1일까지 서버직무대행 상태가 되었다.<br />
-상임대표서버직은 공석이 되어 1기 지도부는 10월 1일까지 서버직무대행 상태가 되었다.<br />
 == 주의사항 ==
 담합으로 오해받을수 있으나, 담합이 아니다. 깃헙에서 창설을 공표하고 창설했기에 공식 연합이 맞다.
 
