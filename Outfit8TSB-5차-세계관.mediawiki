@@ -12,9 +12,18 @@
 minus8, zedrin, CS124 캐릭터 추가<br />
 제이와 친구들 외 캐릭터 추가 및 컨텐츠 질 향상<br />
 Primary Series 변경: BFOI -> BFS<br />
+보이스 Provider 변경: Narrator's Voice -> Narrator's Voice + LazyPy.ro(<strike>VoiceForge</strike><ref>Cepstral측에서 API 서버를 내려버리는 바람에 접속이 막혔다.</ref> + Acapela Cloud 외)<br />
 메인 에디터 변경: Kinemaster -> FlashThemes + Kinemaster<br />
-연재처 변경: 네이버 -> 뉴그라운즈 + 플래시테마<ref>시리즈 언어가 다국어로 변경되면서 연재처도 변경되었다.</ref><br />
+연재처 변경: 네이버 -> 뉴그라운즈 + 플래시테마<ref>시리즈 언어가 다국어로 변경되면서 연재처도 변경되었으며, 기존 연재처는 네이버 아이디에 명의 문제가 생겨서 방치되었다가 결국 5월 18일 TADC 개봉취소 사건 영향으로 모든 영상이 내려갔다.</ref><br />
 진행 장소 변경: 오메가 아일랜드 -> 게임랜드<br />
 등급 상향: 전체관람가 -> 15세관람가(M), 12세관람가(T), 전체관람가(E). 통틀어서 뭉탱이.<ref>캐릭터들의 신규 유입으로 특정 캐릭터에 M등급이 적용될 확률이 커서 결국 MTE시스템을 적용했다. 여담으로, 이것도 케인 내수용.</ref><br />
+
+== 2차적 세계관 개편 ==
+보이스 Provider 변경: Narrator's Voice + LazyPy.ro -> GoSpeech Replit + LazyPy.ro-WillFromAfar<br />
+메인 에디터 변경: Kinemaster -> FlashThemes + Kinemaster<br />
+연재처 추가:  뉴그라운즈 + 데일리모션 + 플래시테마 + 오디시<ref>뉴그라운즈는 업로드 시스템상 업로드 실패 여부가 유저 투표로 판가름 나는데다가 유저 특성상 Barney Error Project는 업로드 투표에서 입구컷당할 확률이 높아서 타 플랫폼을 도입했다.</ref><br />
+진행 장소 변경: 오메가 아일랜드 -> 게임랜드<br />
+뉴그라운즈 한정 등급 하향: 12세관람가(T), 전체관람가(E)<ref>뉴그라운즈 측에서 아프록시마스터의 MTE 시스템에 맞지않는 등급으로 M등급 조건을 변경하는 바람에 뭉탱이 시스템에서 전체-12세로 등급이 하향되었다. 따라서 CS124-TH 카테고리는 뉴그라운즈에서는 등장할 수 없게 되었다.</ref><br />
+
 = 각주 = 
 <references />
