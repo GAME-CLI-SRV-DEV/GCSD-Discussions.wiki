@@ -18,7 +18,7 @@ suginoko1이 Team Neko에 합류하였고 이를 통해 2b2tjb에서 서버를 �
 |-
 |colspan="30" | nekodayo8442(보조운영자) <br/>
 |-
-|colspan="30" | suginoko1 <br/>
+|colspan="30" | suginoko1(홍보대사) <br/>
 |}
 
 {|
@@ -26,9 +26,9 @@ suginoko1이 Team Neko에 합류하였고 이를 통해 2b2tjb에서 서버를 �
 |-
 |colspan="30" | CensingSmile123(아프록시마스터 무정부서버 2004 운영자) <br/>
 |-
-|colspan="30" | Akkey75(2B2TPVP.JP 운영자) <br/>
+|colspan="30" | Akkey75(2B2TPVP.JP 운영자, 아프록시마스터 무정부서버 2004 관리자) <br/>
 |-
-|colspan="30" | nekodayo8442(2B2TPVP.JP 보조운영자) <br/>
+|colspan="30" | nekodayo8442(2B2TPVP.JP 보조운영자, 아프록시마스터 무정부서버 2004 관리자) <br/>
 |-
 |colspan="30" | suginoko1(아프록시마스터 무정부서버 2004 보조운영자) <br/>
 |-
