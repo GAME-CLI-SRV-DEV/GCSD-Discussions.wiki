@@ -44,6 +44,8 @@ ViewMultimedia는 위성방송과 유선방송서비스를 동시에 개시하�
 = 사용된 수신기 =
 CISCO/사이언티픽 애틀랜타 Explorer<br />
 ARRIS/모토로라 Digital Consumer System<br />
+ARRIS/모토로라 Streamaster/Blackbird<br />
+MOXI 시리즈<br />
 TiVo 시리즈 <br />
 ViewPal 시리즈 <br />
 HDHomeRun 시리즈 <br />
