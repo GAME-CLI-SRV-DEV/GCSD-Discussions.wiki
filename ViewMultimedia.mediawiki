@@ -231,7 +231,7 @@ Pace 셋탑박스 (전용 케이블카드-스마트카드 어댑터 제공)<br /
 삼성전자 SMT-C5320 <br />
 다산 DAS-H965K
 다산 DAS-H910S/휴맥스 DVR-H910S - 동일모델이다. 이거는 아예 위성유선겸용수신기. 다산네트워크 측과 휴맥스 측에 공동의뢰하였다.
-
+익스트림익사이트먼트 XP-100 - MOXI 처럼 DVD 플레이어를 장착한 모델로 2012년 출시되었으며 마세코의 철수 이후에도 섀시가 제작되고 있다. 2019년에는 64GB 램 모델이 출시되었다. 최대 용량 10TB. 아직도 뉴온을 장착하고 있다.
 = ViewPal =
 <img width="718" height="132" alt="image" src="https://github.com/user-attachments/assets/ca8a5087-0b55-4905-9c03-c22d668b8553" />
 <img width="718" height="132" alt="image" src="https://github.com/user-attachments/assets/57bd921a-1f7b-44a7-aae4-b232e8b5fffe" />
