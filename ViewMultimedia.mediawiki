@@ -223,7 +223,7 @@
 {| class="wikitable" style="text-align: center; color: green;"
 !colspan="6" | DBC And ViewVerse LLC.
 |-
-|colspan="4"| 
+|colspan="4"| <img width="1576" height="143" alt="image" src="https://github.com/user-attachments/assets/6877c0cc-7b19-4583-8d25-0f6ebbfdc8ff" />
 |-
 |rowspan="2"| 법인명
 |-
