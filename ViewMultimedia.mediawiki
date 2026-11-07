@@ -20,20 +20,111 @@
 
 = 설립 =
 2004년 PLUS커뮤니케이션을 재편해 종합유선방송사 뷰멀티미디어 인터넷 주식회사로 설립되었다.
-2006년 위성DMB 서비스를 시작했다. 거기에 기술중립성 유료방송 기술을 앞세워 유선방송 구독자가 위성방송까지 가입하면 7-10 GPT에 볼 수 있었다.
 하지만 2004년 전쟁통에 설립된 탓에 2009년 일부 기지국이 미미가 잔당들에게 점거당해 방송 수신이 중단되는 사태가 발생했다.
-2015년 미국이 전쟁에 개입하면서 미국 경쟁사인 컴캐스트와 경쟁했다. 2017년 전쟁이 끝나면서 서비스를 재개했으나 대세가 IPTV로 기울었는데, 여기에 굴하지 않고 IPDMB 서비스까지 개시하면서 그리고 또 이걸 케이블 수신기에 내리꽃는 기염을 토해낸다.
+미국 경쟁사인 컴캐스트와 경쟁했다. 대세가 IPTV로 기울었음에도 불구, 이미 인프라를 갖추고 있어 동시송출 체제로 전환할 수 있었다.
 
 = 뷰멀티미디어 소속회사 =
-== 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 (본사/아메리카지사)==
+== 북미/본사 ==
+{| class="wikitable" style="text-align: center; color: green;"
+!colspan="6" | ViewMultimedia Internet Entertainment Enterprises Asia-Pacific Inc.
+|-
+|colspan="4"| 
+<img width="992" height="173" alt="image" src="https://github.com/user-attachments/assets/da06954c-9085-40e3-ad7f-a701390172c3" />
+|-
+|rowspan="2"| 법인명
+|-
+| 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 주식회사
+|-
+|rowspan="2"| 모회사
+|-
+| 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 인터내셔널 코퍼레이션
+|-
+|rowspan="2"| 설립일
+|-
+| 2004년 뷰멀티미디어로 일괄 변경
+|-
+|rowspan="2"| 주주
+|-
+| 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 인터내셔널 100%
+|-
+|rowspan="2"| 대표이사
+|-
+| 픽시 서니데이즈 (모회사 대표)<br /> 
+라파엘 위스커튼(대표이사)
+|}
+== 아태지역 ==
+{| class="wikitable" style="text-align: center; color: green;"
+!colspan="6" | ViewMultimedia Internet Entertainment Enterprises Asia-Pacific Inc.
+|-
+|colspan="4"| <img width="1503" height="217" alt="image" src="https://github.com/user-attachments/assets/d797bd4b-1309-478e-bae0-da6584939f0c" /> <br />
+(CI)<br />
+<img width="593" height="249" alt="image" src="https://github.com/user-attachments/assets/04930006-da5f-49ac-82f0-fedb89529b92" /> 
+<img width="1254" height="197" alt="image" src="https://github.com/user-attachments/assets/fa27ed4e-226d-42bf-8049-8a722d85d049" />
+<br />
+(제2CI/BI)
+|-
+|rowspan="2"| 법인명
+|-
+| 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 아시아퍼시픽 주식회사
+|-
+|rowspan="2"| 모회사
+|-
+| 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 인터내셔널 코퍼레이션
+|-
+|rowspan="2"| 설립일
+|-
+| 2004년 뷰멀티미디어로 일괄 변경
+|-
+|rowspan="2"| 주주
+|-
+| 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 인터내셔널 100%
+|-
+|rowspan="2"| 대표이사
+|-
+| 픽시 서니데이즈 (모회사 대표)<br /> 
+윈스턴 브랭클턴(대표이사)
+|}
 
-== 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 아시아퍼시픽 ==
 
 == 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 유럽 ==
+{| class="wikitable" style="text-align: center; color: green;"
+!colspan="6" | ViewMultimedia Internet Entertainment Enterprises Europe Inc.
+|-
+|colspan="4"| 
+<img width="1281" height="187" alt="image" src="https://github.com/user-attachments/assets/5f2d052b-2182-4e34-a68b-1fb91767fc4d" />
 
-== 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 오세아니아  ==
+|-
+|rowspan="2"| 법인명
+|-
+| 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 유럽 주식회사
+|-
+|rowspan="2"| 모회사
+|-
+| 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 인터내셔널 코퍼레이션
+|-
+|rowspan="2"| 자회사
+|-
+| 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 컨티넨탈 유럽 S.E. (유럽 연합)<br />
+뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 그레이트 브리튼 Ltd. (대브리튼-북아일랜드 연합왕국)<br />
+|-
+|rowspan="2"| 설립일
+|-
+| 1995년 PLUS Communications Europe-Britain S.E. <br />
+2004년 뷰멀티미디어로 일괄 변경 (뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 유럽 S.E.)<br />
+2021년 영국 사업부, 유럽 사업부 분사, 지주회사 전환<br />
+|-
+|rowspan="2"| 주주
+|-
+| 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 인터내셔널 100%
+|-
+|rowspan="2"| 대표이사
+|-
+| 픽시 서니데이즈 (모회사 대표)<br /> 
+파커 토커캣(대표이사)
+|}
+== 라틴아메리카  ==
 
-== 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 아프리카 ==
+== 아프리카 ==
 
 == 톰과 벤 스튜디오 ==
 
