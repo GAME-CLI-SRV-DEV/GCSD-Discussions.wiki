@@ -85,8 +85,7 @@
 윈스턴 브랭클턴(대표이사)
 |}
 
-
-== 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 유럽 ==
+== 유럽지역 ==
 {| class="wikitable" style="text-align: center; color: green;"
 !colspan="6" | ViewMultimedia Internet Entertainment Enterprises Europe Inc.
 |-
@@ -122,6 +121,67 @@
 | 픽시 서니데이즈 (모회사 대표)<br /> 
 파커 토커캣(대표이사)
 |}
+
+=== 그레이트 브리튼 북아일랜드 연합왕국 ===
+{| class="wikitable" style="text-align: center; color: green;"
+!colspan="6" | ViewMultimedia Internet Entertainment Enterprises Great Britain Ltd.
+|-
+|colspan="4"| 
+<img width="1281" height="187" alt="image" src="https://github.com/user-attachments/assets/5f2d052b-2182-4e34-a68b-1fb91767fc4d" />
+
+|-
+|rowspan="2"| 법인명
+|-
+| 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 그레이트 브리튼
+|-
+|rowspan="2"| 모회사
+|-
+| 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 유럽 주식회사
+|-
+|rowspan="2"| 설립일
+|-
+| 2021년 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 유럽 S.E. 영국 사업부 분사, 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 그레이트 브리튼 Ltd 설립<br />
+|-
+|rowspan="2"| 주주
+|-
+| 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 유럽 주식회사 100%
+|-
+|rowspan="2"| 대표이사
+|-
+| 픽시 서니데이즈 (모회사 대표)<br /> 
+파커 토커캣(대표이사)
+|}
+=== 유럽연합 ===
+{| class="wikitable" style="text-align: center; color: green;"
+!colspan="6" | ViewMultimedia Internet Entertainment Enterprises Continental Europe S.E.
+|-
+|colspan="4"| 
+<img width="1581" height="187" alt="image" src="https://github.com/user-attachments/assets/4a89b083-1810-4439-a8f6-cf7f2c687dc5" />
+
+|-
+|rowspan="2"| 법인명
+|-
+| 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 컨티넨탈 유럽 S.E
+|-
+|rowspan="2"| 모회사
+|-
+| 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 유럽 주식회사
+|-
+|rowspan="2"| 설립일
+|-
+| 2021년 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 유럽 S.E. 유럽연합 사업부 분사, 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 컨티넨탈 유럽 설립<br />
+|-
+|rowspan="2"| 주주
+|-
+| 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 인터내셔널 100%
+|-
+|rowspan="2"| 대표이사
+|-
+| 픽시 서니데이즈 (모회사 대표)<br /> 
+파커 토커캣(대표이사)
+|}
+
+
 == 라틴아메리카  ==
 
 == 아프리카 ==
