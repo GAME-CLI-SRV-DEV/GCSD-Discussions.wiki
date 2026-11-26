@@ -12,7 +12,7 @@
 | 2004년
 |}
 
-뷰멀티미디어(ViewMultimedia Internet Entertainment Enterprises International Corp.)는 게임랜드 공화국의 ISP 겸 대중매체회사로 오픈 소스 케이블 박스를 주는 것으로 유명하다. 또한, 자동 재페어링이 가능한 스마트카드를 제공하는 것으로 알려져있다.  파란방송이라는 한국 업체를 통해 한국에 추가 진출한 것으로 유명하다.
+뷰멀티미디어(ViewMultimedia Internet Entertainment Enterprises International Corp.)는 게임랜드 공화국의 ISP 겸 대중매체회사로 유명하다. 또한, 자동 재페어링이 가능한 카드도 제공되는 걸로 알려져있다.
 
 소유주는 픽시 써니데이. 니코와는 2살 차이 나는 친구다.
 
@@ -26,7 +26,7 @@
 = 뷰멀티미디어 소속회사 =
 == 북미/본사 ==
 {| class="wikitable" style="text-align: center; color: green;"
-!colspan="6" | ViewMultimedia Internet Entertainment Enterprises Asia-Pacific Inc.
+!colspan="6" | ViewMultimedia Internet Entertainment Enterprises Inc.
 |-
 |colspan="4"| 
 <img width="992" height="173" alt="image" src="https://github.com/user-attachments/assets/da06954c-9085-40e3-ad7f-a701390172c3" />
