@@ -223,13 +223,13 @@
 2023년 CEO의 회사인 마이페이스 그룹과 계열사가 되었다.
 == DBCCubiczirconial Massoptimedia ==
 {| class="wikitable" style="text-align: center; color: green;"
-!colspan="6" | DBCCubiczirconial Massoptimedia Inc.
+!colspan="6" | DBCCubiczirconial Massoptimedia Entertainment Inc.
 |-
 |colspan="4"| <img width="775" height="98" alt="image" src="https://github.com/user-attachments/assets/7c58e5a6-0e91-4afb-800b-b2b300e8a15c" />
 |-
 |rowspan="2"| 법인명
 |-
-| DBC큐빅지르코니얼 매스옵티미디어 주식회사
+| DBC큐빅지르코니얼 매스옵티미디어 엔터테인먼트 주식회사
 |-
 |rowspan="2"| 모회사
 |-
@@ -237,7 +237,7 @@
 |-
 |rowspan="2"| 설립일
 |-
-| 1963년 DBC, 1971년 큐빅 엔터테인먼트, 1981년 지르코니얼 미디어(큐빅지르코니얼)
+| 1963년 DBC, 1971년 큐빅 엔터테인먼트, 1967년 지르코니얼 옵티미디어(합병이후 큐빅지르코니얼 매스옵티미디어 엔터테인먼트)
 |-
 |rowspan="2"| 주주
 |-
