@@ -1,5 +1,5 @@
 {| class="wikitable" style="text-align: center; color: green;"
-!colspan="6" | ViewMultimedia Internet Entertainment Enterprises International Corp.
+!colspan="6" | ViewMultimedia Internet Entertainment Enterprises International Corporation
 |-
 |colspan="4"| <img width="992" height="173" alt="image" src="https://github.com/user-attachments/assets/da06954c-9085-40e3-ad7f-a701390172c3" />
 |-
@@ -12,7 +12,7 @@
 | 1987년 PLUS Communications
 |}
 
-뷰멀티미디어(ViewMultimedia Internet Entertainment Enterprises International Corp.)는 게임랜드 공화국의 ISP 겸 대중매체회사로 유명하다. 또한, 자동 재페어링이 가능한 카드도 제공되는 걸로 알려져있다.
+뷰멀티미디어(ViewMultimedia Internet Entertainment Enterprises International Corporation)는 게임랜드 공화국의 ISP 겸 대중매체회사로 유명하다. 또한, 자동 재페어링이 가능한 카드도 제공되는 걸로 알려져있다.
 
 소유주는 픽시 써니데이. 니코와는 2살 차이 나는 친구다.
 
@@ -539,7 +539,7 @@ Pace 셋탑박스 (전용 케이블카드-스마트카드 어댑터 제공)<br /
 |-
 |rowspan="2"| 주주
 |-
-| 네이버 100% → <br /> 네이버 42.75%, NAVER J. Hub 7.25% <br /> 플러스커뮤니케이션 49%(뷰멀티미디어 아시아 퍼시픽에서 계열분리 후 뷰멀티미디어 인터내셔널 자회사로 편입. 이후 NH, U+ 측에서 네이버 지분 50% 양수)
+| 네이버 100% → <br /> 네이버 42.75%, NAVER J. Hub 7.25% <br /> 플러스커뮤니케이션 49%(뷰멀티미디어 아시아 퍼시픽에서 계열분리 후 뷰멀티미디어 인터내셔널 자회사로 편입. 이후 NH, U+를 비롯한 각종 측에서 네이버 지분 50% 양수)
 |}
 {| class="wikitable" style="text-align: center; color: green;"
 !colspan="6" | (주)인터넷플러스 (신) -> (주)뷰멀티미디어인터넷엔터테인먼트
@@ -574,12 +574,12 @@ Pace 셋탑박스 (전용 케이블카드-스마트카드 어댑터 제공)<br /
 |-
 |rowspan="2"| 주주
 |-
-| 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 아시아퍼시픽 49%, NH 26%, LG U+ 25%
+| 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 아시아퍼시픽 49%, 플러스액티브 25.5%<ref>순수 국내법인.</ref>, 엑스플러스 25.5%<ref>순수 국내법인.</ref>
 |}
 
-뷰멀티미디어 계열 자율경영법인이다. 설립 초반에도 그랬듯 VM은 방송법 규제가 빡센 곳에서는 자율경영을 추구한다.
+뷰멀티미디어 계열 자율경영법인이다. 설립 초반에도 그랬듯 VM은 방송법 규제가 빡센 곳에서는 그 주식 한계만 소유한다.
 
-연결 제무제표로 인해 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 인터내셔널 코퍼레이션을 두고 있다. 
+연결 제무제표로 인해 조모회사로 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 인터내셔널 코퍼레이션을 두고 있다. 
 
 2019년 (주)네이버스마트시스템이 설립되었다. 
 
