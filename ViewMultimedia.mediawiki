@@ -24,7 +24,7 @@
 
 1995년 전화모뎀 인터넷 서비스 사업을 시작했으며 경쟁사는 당연히 로드러너 초고속 인터넷, 앳홈이었다. 당시 이메일 주소는 <code>@online.pluscommunications.net</code>이었다.
 
-1998년 엔터테인먼트 시스템도 출범했다. 
+1998년 플러스 엔터테인먼트가 출범했다. 
 
 당시 터미널 타입 접속 광고는 다음과 같았다.
 
@@ -74,8 +74,12 @@ Type Map for map and Type /.
 
 </pre>
 
-2004년 PLUS커뮤니케이션을 재편해 종합유선방송사 뷰멀티미디어 인터넷 브로드밴드 주식회사로 설립되었다. 당시 MOXI의 DVD 기능을 활용해 
-2012년에는
+2004년 PLUS커뮤니케이션을 재편해 종합유선방송사 뷰멀티미디어 인터넷 브로드밴드 주식회사로 설립되었다. 당시 MOXI의 DVD 기능을 활용해 게임사업을 영위하고 있었다.
+
+2007년 뷰멀티미디어 인터넷 브로드밴드 미디어 앤 엔터테인먼트 스튜디오 게임 사업부가 디지털 게이밍으로 재편함과 동시에 뷰버스로 이관된다.
+
+2012년에는 DBC큐빅지르코니얼을 인수했다. DBC큐빅지르코니얼은 기존 NBC 소속 채널이었던 뷰버스NOW의 지분 50%를 행사하게 되었으며, 기존 뷰멀티미디어 인터넷 브로드밴드 미디어 앤 엔터테인먼트 스튜디오 게임 사업부는 뷰버스에 인수된다. 뷰멀티미디어 인터넷 브로드밴드 미디어 앤 엔터테인먼트 스튜디오는 DBC큐빅지르코니얼에 합병된다.
+
 미국 경쟁사인 컴캐스트와 경쟁했다. 대세가 IPTV로 기울었음에도 불구, 이미 인프라를 갖추고 있어 동시송출 체제로 전환할 수 있었다. 무려 TVE까지 넣은 걸 고려하면, 사실상 물량공세.
 
 
@@ -367,7 +371,7 @@ Type Map for map and Type /.
 |rowspan="2"| 주주
 |-
 | 뷰버스 엔터테인먼트 50% <br />
-NBC유니버설 -> DBC큐빅지르코니얼 50%<ref>컴캐스트 측에서 NBC의 계약을 해지하는 바람에 DBC 계열 케이블 직사채널 LP로 변경되었다.</ref>
+NBC유니버설 -> DBC큐빅지르코니얼 50%<ref>컴캐스트 측에서 NBC의 계약을 해지하는 바람에 DBC 계열 케이블 직사채널 LLC로 변경되었다.</ref>
 |}
 === SkydanceCBS ON ViewVerse ===
 {| class="wikitable" style="text-align: center; color: green;"
@@ -427,7 +431,44 @@ NBC유니버설 - 버산트 각각 25%
 === ABC ON ViewVerse ===
 == 마이페이스 그룹 ==
 = 소속 소멸회사 =
-== ViewMultimedia ==
+== 뷰멀티미디어 인터넷 브로드밴드 미디어 앤 엔터테인먼트 스튜디오 ==
+{| class="wikitable" style="text-align: center; color: green;"
+!colspan="6" | ViewMultimedia Internet Broadband Media And Entertainment Studio Inc.
+|-
+|colspan="4"| 
+<img width="1700" height="150" alt="image" src="https://github.com/user-attachments/assets/0d060d11-192e-4e0a-b2c2-204e6aaf571c" />
+|-
+|rowspan="2"| 법인명
+|-
+| ViewMultimedia Internet Broadband Media And Entertainment Studio Inc.
+|-
+|rowspan="2"| 설립일
+|-
+| 1998년 플러스 엔터테인먼트
+|-
+|rowspan="2"| 해산일
+|-
+| 2012년 8월 DBCCubicZirconial에 법인 흡수
+|-
+|rowspan="2"| 후신
+|-
+| DBC큐빅지르코니얼(법인) <br />
+뷰버스(게임 사업부)
+|-
+|rowspan="2"| 주주
+|-
+| 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 인터내셔널 코퍼레이션 100%
+|-
+|rowspan="2"| 모회사
+|-
+| 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 인터내셔널 코퍼레이션
+|}
+
+1998년 플러스 엔터테인먼트로 Motorola Streamaster 5000에 게임-영화 배급 목적으로 설립했다.
+
+2004년 사명이 뷰멀티미디어로 일괄 변경되었다. 
+
+그러나, 2006년 DVD 기기인 BMC9000의 생산이 중단되고, 2007년에는 BMC9000 일부 모델의 배급이 제한되어 게임사업부는 결국 다운로드 - 클라우드 / PC-XBOX 게임으로 노선을 틀었다. 이후 게임 배급을 디지털로 이어가다가 2012년 DBCCubicZirconial에 법인이 흡수되었다. 이때 게임사업부인 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 게임 네트워크는 뷰버스 엔터테인먼트로 떨어져 나갔다. 기존 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 무비 스튜디오는 CubicZirconial Movies와 같은 계열사가 되었다.
 = 논란 및 사건사고 =
 == NBC 계약 종료 ==
 
