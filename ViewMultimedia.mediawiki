@@ -346,6 +346,33 @@ Type Map for map and Type /.
 |-
 | 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 인터내셔널 코퍼레이션 100%
 |}
+
+=== ViewMultimedia Internet Entertainment Enterprises Games Network ===
+==== 배급 게임 ====
+===== Deal Or No Deal =====
+{| class="wikitable" style="text-align: center; color: green;"
+!colspan="6" | ViewMultimedia Minecraft Launcher
+|-
+!colspan="4"| 
+<img width="2000" height="1125" alt="image" src="https://github.com/user-attachments/assets/3472fc62-687f-4427-a96f-69688fe84f6e" />
+
+|-
+|rowspan="2"| 출시일
+|-
+| 2006년 (DVD-VM용)
+2012년 (DVD-VM, PC판 출시)
+|-
+|rowspan="2"| 개발
+|-
+| 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 게임 스튜디오 유한책임회사
+|-
+|rowspan="2"| 배급
+|-
+| 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 게임 네트워크 유한책임회사 (2007-현재) / DBC큐빅지르코니얼 게임즈 (2012-현재)
+|}
+
+뷰멀티미디어의 첫 PS3 배급 게임. BMC9000용에서 포팅한 DVD게임이다. 정작 DVD로 만들었을때는 플래시로 돌아가가지고 
+
 === DBCCubiczirconial & ViewVerseNOW ===
 {| class="wikitable" style="text-align: center; color: green;"
 !colspan="6" | DBC And ViewVerse LLC.
@@ -469,6 +496,7 @@ NBC유니버설 - 버산트 각각 25%
 2004년 사명이 뷰멀티미디어로 일괄 변경되었다. 
 
 그러나, 2006년 DVD 기기인 BMC9000의 생산이 중단되고, 2007년에는 BMC9000 일부 모델의 배급이 제한되어 게임사업부는 결국 다운로드 - 클라우드 / PC-XBOX 게임으로 노선을 틀었다. 이후 게임 배급을 디지털로 이어가다가 2012년 DBCCubicZirconial에 법인이 흡수되었다. 이때 게임사업부인 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 게임 네트워크는 뷰버스 엔터테인먼트로 떨어져 나갔다. 기존 뷰멀티미디어 인터넷 엔터테인먼트 엔터프라이즈 무비 스튜디오는 CubicZirconial Movies와 같은 계열사가 되었다.
+
 = 논란 및 사건사고 =
 == NBC 계약 종료 ==
 
