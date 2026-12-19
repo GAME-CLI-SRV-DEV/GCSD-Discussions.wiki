@@ -1,0 +1,40 @@
+{| class="wikitable" style="text-align: center; color: green;"
+!colspan="6" | GoSpeech
+|-
+|rowspan="2"| 개설
+|-
+| 2026년 2월 9일 (1차) <br />
+2026년 12월 10일 2시 저장소 포크 및 GitHub Pages 형식으로 재개설(공식, 비공식) <br />
+|-
+|rowspan="2"| 개설인
+|-
+| GrapzMen<br />
+Outfit8TSB
+|-
+|rowspan="2"| 폐쇄
+|-
+| 2026년 12월 부분폐쇄 <br />
+2026년 12월 10일 Replit 앱 폐쇄, Github Pages 이전<br />
+2026년 12월 22일 부분폐쇄(VoiceForge 코너) <br />
+2026년 12월 25일 부분폐쇄(VoiceForge 코너, 비공식 미러) <br />
+|-
+|rowspan="2"| 운영
+|-
+| 아프록시마스터 스튜디오 2004 (비공식 미러)<br />
+Grapzmen
+|}
+
+= 개설 =
+2026년 2월 개설되었다. 당시에는 잘 알려지지 않았다.
+
+= 유명세 =
+2026년 9월-10월경 VoiceForge Patch가 적용되면서 유명세를 타게되었다. 그러나 이 패치로 인해 VoiceForge가 정책을 변경했고 이것 때문에 적용된지 3달만인 12월 22일 서버 제공자 측에 정지명령이 내려와 서버를 운영할 수 없게 되었다.
+
+= 폐쇄 =
+2026년 12월 5일 API 전용 전환 예정이었으나, 12월 6일 사이트가 잠깐 부활했다가 12월 10일 소멸했다. 이후 Github로 이전된 걸 파악한 Outfit8TSB 측에서 사이트를 미러링하여 비공식 미러가 되었다.
+
+= 2차 폐쇄 =
+그리고는 12월 22일 서버를 제공하던 Bro946이 VoiceForge로부터 VoiceForge 미러서버 운영중단 명령을 받아 VoiceForge 코너가 삭제된다. Outfit8TSB는 3일 유예를 두고 있다.
+
+Outfit8TSB는 바로 Liberate VoiceForge 웹사이트를 개설하였다.
+
